@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 28 Nov 2026 07:46:26 UTC
+Date: Sat, 28 Nov 2026 20:00:18 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsKhtIACgkQSMjV5ji9
-inzxSA/+MhznSWddAzfOIdanYVpl1gf/IwnjhFm0x6gqmH/3qE52zralN2pwKKs0
-hCO1h6eAEPrenh++j2lgF/ixcKr5S4/418xKZ3G7m06cfEtAP5ghvabq+ztj2ypO
-htG/Iig13Ty9FWlPzM+zbLpgqmHkV7DNJ2rwHSbXSNNq5tykwRSM4MshqMyGZlsl
-tZmz8ivju+YL05dMEy5cBVY9TDY0EvZ/DikNTfLQrLs+0x7h27AJLFzwq+icZKmX
-arx5ZyLxA6ScEEg7BeClDK0rxripszW7sp5xF8IM80mcw5IEMn6qbBcWt+F5kG1e
-SPpjTZILSN53oaykgF5z9R7YcWZwpsTH4TOvqDG3wP/HVBJCyMl/zgWDZe0jaAI8
-NtX0yE+tT5TZmiK/XfOpvO5TxBDFA+p6Qj++7nrLTjjKhExpgw+GXqH1QwKaMbZu
-M3KEHsMwzFtAyQQtKle3KS3r+94ZXOL39I8neRh/OOCd2xDYwpAYpfHgMHt6aNsW
-cRy+flTHQ3Hvjpk9WBJSFTCMMA67TKAq1w2OdVa7eDkcNSMARtDVfmCaflXRb1eU
-3WRrIlDR/v5//Wdvl3dun9lhWNre82kk9mhzLvI3VlJthDvX2dqyFUJSBMyLjMnr
-ydO6vSU08ogShOVE+0mciXwQzu+40fUHyicKXJsZ1ZxJ1rkuimo=
-=7rKY
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsLMtIACgkQSMjV5ji9
+iny7Wg/+PGGU6MrJif88OuJYha4z4prrBN+yQXDiKmdzFNrSBzX5RrWwg3ci/JQi
+i7XPHpBQhWS49ESjj0oO0RpGz4LAaKqHdkzaHgISafF43wSI0xPMKWR6wXLVN9mp
+qiU5lGH6AAqqqukrK+eouM92z5tx9gkSAU48aoJ0E3MgX0rFVGe8SAu8zWVahcWo
+IrAVXpSenfLkfhQdF0EU0d762MqhfwsioxklKBuOLNHQEBCcL4n42v8te9ILdZ19
+ZcAQst5Eo9DLIMQXMWPeQKB66yNqhEug30C8T+Od8aRzoyUqeYKk+AGjoI9gBZZs
+2Yo4HBdPwbl6xow13L2uHGlRjKzi/yfqqfNKkoh8HgCHAVzafga82TRMk+wMQEBm
+SVSd6OJaKREH+UA+PygPdNQhOc4KDAIleg83dGWdk0Qj36valnErA7RnDOKmhvDv
+gBj6UAz2cvp4NEit45Zb3Zk8zrkpWAnjrjPoEudwuLOxSv6G7tSa9OJCGHK9eeeV
+/oUrqrgcjYXAwHYeovQ3ovyo5yu91a8mG6KvqNLryysGQj5Lz9uzZz98GOQ4gwbA
+BHXUfLfgxW5SNnvO4uJ6IE1yMyaAO56dmSFGOxwTyHWwIT77lDCtOMy/lOc118K2
+gb3t1zLEhO3LzhKF0WqSbb3y2F8saBBARdoYgbzPyPIzzT4XPTA=
+=aU7D
 -----END PGP SIGNATURE-----
