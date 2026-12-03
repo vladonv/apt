@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Wed, 02 Dec 2026 02:25:43 UTC
+Date: Thu, 03 Dec 2026 07:15:46 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsPgacACgkQSMjV5ji9
-inyy2hAAz+dmhxFaVX6GMetVYwfrHiUtp6oeO6WaHqKFWSf4SDoxGrvTreD3OJ4m
-/pWja8nmOpjvfJTJnw7ScsM7o7MP4y5KDVOMFd3AUqPEoXTBS1Ks9Ypq9SDAPDP5
-c4vzKIC1P6TKxhURCemFrKdfDpZ0Nc0YOSu+C6SdIbiUTxzkEvyj5FqyePtTSsyC
-tWTp7oe5JgLCJzyw8ka4SjWfeROcl5ElybZsAeq40QDKeS2eZtV4FyHfojCmpvH+
-g54t6XKHRPMR7xsEHB2uTCrZUAUJWUUVev49I588nqri5SprcuF03iF9Fpks9udo
-L4NhUc9lH4VyGSnTkPV25/7F4+6iAxVrorUb5NoLhgW1bJDohbFA05wwIKqLHhen
-2Zl6Q2za977c/y/cJabF0WWEuyeAVVgmive0b9BY6g0FaknOwJxyK72tNW8ofa3r
-QF0SvX6UzWPYcG6YlkdiHMn3glJLjkLSb4Bw99Mkwa6cKNFXi8er4gPODGKnRY5l
-aEwarICcWXcJQU3x3LBubPbDvKVIGMIvdMpJZWOMAdaZbK+t9ixVVnC31gq+cJ+Y
-v6KsIe41ioRtVUnTzCRL0Ib46PYO4X0R0VrUxiW2jDrKVWOjAT+Cmg127IzZkLC/
-HDBp2fqDIDnJocXdw691aCLoETFP2GprH/iL3NAErsuMkHP+Dvw=
-=Hpt+
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsRFyIACgkQSMjV5ji9
+inx0zBAAmJ3ChTYmZtvxZYxc88/9LhqOai46Gyo4o+DJrM2PEDwpZxLHSDcqRJMx
++XmnQ0vINeSldSR0VUc646QdP9j0OfXFaAwyb0TeY1MaRkidywwI+RElueKJq7Aj
+5DIKdKGFDHo9brrLstJ3f46Dujbj6DW+ooBWXK3VgpSZ5KI3E04Lz40K7fY1yLav
+EtNqANU9McaAfVlpgT8/VBVswurW8g31/ynTbJlddPb7Nzmc273xiIHpHjWpSnLd
+VshLMZqm9xH5waIbQWu/icJitveHQbWEvzGBrjWVBt2k3S0NIIPHN3EgpKkEOkj2
+MGRUAJa/EKPTELOCWj7CJbwnkxOXzq3FHeSVys30tJJlaBQOJUmQswexDHGu99Ef
+ti09DytH6+S+ewlGzC+MN6oEiEFFk2HiBjjBvYkgwRxOTcrpTyxtunkXDyOzyTjj
+Bg3mHS9aN8pnrOhKVkV4M/hK+A/SmAHBo1GtCDJhtuPoGWfKpzMOTuBVSyhcAROe
+iDq30o296UPcdElrY4fW8CFA7+PjJ1MBYJRKSu418xD5dek6jVmpQGuf30XqCSyv
+GwqgYlfP9LuiTq9dV6H1Za7orkO/iDmLzNjhEjFEDpLI3aTupLtcT7/NIc4HU09R
+KYsCRIKY/PDkQuNSpqBQq8yRHlR84r9ia6CIsK7ogAR/tU0nFbc=
+=AurZ
 -----END PGP SIGNATURE-----
