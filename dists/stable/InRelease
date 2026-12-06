@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 20:28:21 UTC
+Date: Sun, 06 Dec 2026 07:29:48 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsUc+UACgkQSMjV5ji9
-inyr0RAAhvOd6n5onjQMdpF8YIR68QT9jpamNgk2MvT5+P49yfmruGKCMl512U8V
-sH0biAEFTzvQURrdqVyHCsaZozV0oXxsJyvjpMWYAdbwBIMjRCtddyzUrRoDQlOO
-iUoUTf4n+ol3Gcc99/45RkD7ZbyBtpsIUGOB7v7wNp5iOzOtAR9lHMt02VWTigk1
-T9703ja+4RqoZdkQc0k2wcAAw5suwcLL9d4OkEOxApBQDMrwY7cCIIkCv58X9XlU
-Q/nHmxz7mzGeoWaD8L3RESPxBWh8LswgI4Px4rXadG5EWEMOZ+fZ6kr4KPGutEIS
-RYeuHDmTBBcSeWIytIc+i9ERsIAmSaNR7mQX8+7PIGcdF+icCc7JSRCdHcFbmquU
-AUGaho/sLleT3fu2gycdQMZ0P9N9PS+Up8VNAAjugSrfzQJlrJ6F/Bc+o/njJniY
-sr6BS8TMcdXxB6fo3YoexXnurarRnLcU7GRC+E+j4Hj0WpFKian4cTNIbBv/ECCQ
-lTtCKrGkfRogScFtPnLbzOSjciRS9fx5EztUeIJHZEoDmXMxoVkcyaIx4jwWnIMJ
-If2qBk4P1xoCZ40cUJGNECLMlSBMrnqt4C8Lt2AMqMvWr08F3YIr1cz0CjANtvwD
-I+CbWLMfoNew/wZ4vv1m0bYZPpjxQGX44G1Wo4tb2E4/C4q5Rzc=
-=Iovr
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsVDuwACgkQSMjV5ji9
+inxt0hAAmfEKdyiOE59KqqwPaMDq3vLXYwM9fd/PZ6kN3EUI70p24C0rM4Z+BlNR
+yCgWC2oO3WoKAcDKOqHTcwTZEb/VgFFB5Yz2Tmxvb7t2MUW4yq4txwPN/MV0ymXt
+1Hll4ApqAJwsHCWwqmTnEJPx0PVDPDnuPpOTsp5qvYoNiWgnPIeBMOKTC/t1tUSM
+iiZJU1GNvfnk5k39OOCSCgJfqs2ZdEKKG83ACvU8MdfZQuteHXDrQpQYW7ij/gIS
+P+/94TrE6/S9vCuDdWXBhMqLD0mrNk4bsxSqdo+YXaERCdH2QLTIjhSyu0DlTh9N
+q3ulQR3sslN0Ssd+TXC3AkvMGJfyVD0/4w/1LeVA+wMr+hqBPIUbYbjFtbj08scP
+U886mcCIUxEGkuhG2MB0pbBDbqNy5nzURZOs5g1UjH+BFxmjQ3h3OdJnm7j0zVh5
+ubGDsTzwU2GOn6+yR4bcxngbdYET1TmyAbhTh3pFp9MFT0WZio25MWvl/7PZx3qo
+KiGNKHVOWe0YCZ6Syn8g/QVi9CfDB86iX2t/WgIBity9aAvpH3F2pHLsMPAOo1oG
+DOVNguNAZFPnhZOTlnuTLumHHY9nm9xn4fJ0gNAh/yH156RF1xws/BXBpbTwjf7R
+ACHG3+NGOYDCuiLakeh8bB+S53hQqjbaLH/dXN0g8dbrOtVvouI=
+=+tYi
 -----END PGP SIGNATURE-----
