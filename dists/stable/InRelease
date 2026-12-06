@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sun, 06 Dec 2026 07:29:48 UTC
+Date: Sun, 06 Dec 2026 20:29:43 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsVDuwACgkQSMjV5ji9
-inxt0hAAmfEKdyiOE59KqqwPaMDq3vLXYwM9fd/PZ6kN3EUI70p24C0rM4Z+BlNR
-yCgWC2oO3WoKAcDKOqHTcwTZEb/VgFFB5Yz2Tmxvb7t2MUW4yq4txwPN/MV0ymXt
-1Hll4ApqAJwsHCWwqmTnEJPx0PVDPDnuPpOTsp5qvYoNiWgnPIeBMOKTC/t1tUSM
-iiZJU1GNvfnk5k39OOCSCgJfqs2ZdEKKG83ACvU8MdfZQuteHXDrQpQYW7ij/gIS
-P+/94TrE6/S9vCuDdWXBhMqLD0mrNk4bsxSqdo+YXaERCdH2QLTIjhSyu0DlTh9N
-q3ulQR3sslN0Ssd+TXC3AkvMGJfyVD0/4w/1LeVA+wMr+hqBPIUbYbjFtbj08scP
-U886mcCIUxEGkuhG2MB0pbBDbqNy5nzURZOs5g1UjH+BFxmjQ3h3OdJnm7j0zVh5
-ubGDsTzwU2GOn6+yR4bcxngbdYET1TmyAbhTh3pFp9MFT0WZio25MWvl/7PZx3qo
-KiGNKHVOWe0YCZ6Syn8g/QVi9CfDB86iX2t/WgIBity9aAvpH3F2pHLsMPAOo1oG
-DOVNguNAZFPnhZOTlnuTLumHHY9nm9xn4fJ0gNAh/yH156RF1xws/BXBpbTwjf7R
-ACHG3+NGOYDCuiLakeh8bB+S53hQqjbaLH/dXN0g8dbrOtVvouI=
-=+tYi
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsVxbcACgkQSMjV5ji9
+inxbzBAAivfHZDFfc4PqZH+WNLFLqTlAbOZR9qYl9YcGUKShuRxkpWVYsJ5TCLVQ
+5k0z7erjrdhGkFQZ/e4PCHEWZC/wHiiIma+5sGXQZfm3AZFUzIXpYKoCTIKHFN57
+p6+cVWxzhlVZ2H6trdXHWqzNbiLN2DOVSmjTrFY+DZK5NiQvXLYQw4MWc8cYB2VP
+XRCDc3pedJ1IDT1LvJwoc2nKdWKElHWc/dJ+jgdihxZ5LFsrkBbraUhGV6d/h+6h
+wxdlaEJU8bnbQhhHOysMUX6M+Mz79805UlaXJwoh9ziWY4dlH3XcTqRSlMPcZMY5
+VaPMm/0Id8+EWM1rNkymb/2K1iRoK16MP3D+elfy0kJa1NUAA6LGt+1cCz5XGgg7
+iFeVXBkbOzIc5Q6rBvZe4Qp+rzS4LGa7Bei4dHt/mmCJRh+x91RVRm9vV68Xgmbk
+2dlp6zQCWNgMILsoQXR7ZW2UHuFGdxGYAPjlSvfDGOt2xX9PFhkEFNVOVQADggaj
+M+7kLUhRPPFK+sYn5mGKDL6DtDCTGNrEShbzFbFWRZ82i61qkJYhN5BszkMB5A5Z
+LNgz8l2qCWGkDRqZI3Ir7bTqXJ805igH+pUixkP/H3QMcqIgHdI0C65OGGkyoGnl
+WMNTcJ5Cqho+M9SyzvaXsBjw6NSLGs7Ed9IoAlowzLE4vqeBExk=
+=HGCB
 -----END PGP SIGNATURE-----
