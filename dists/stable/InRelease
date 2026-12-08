@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Mon, 07 Dec 2026 08:07:37 UTC
+Date: Tue, 08 Dec 2026 01:58:29 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsWaUkACgkQSMjV5ji9
-inxwdBAAq5Vuv7H8APpF9eJckIyTZw50OJHrzaN/Mv+J8YSWYrIrTHWm29Mk1M9k
-M4bc2WA8FqlvtoMqkDhx8DBDr8x9DsxeHbSTONQKW3A0VsaNqZAXnd0YbVQDSz0O
-YggjW0m8MnplPqB/pWL0rq5UqZTZlAoWgwyab4h0QEM8qRc2IXvpIIKbtkd2xmcW
-0QeFfpIcYdrDhUwyLE+07B/teb/fRwMdTirG6guvipKugJAX3f62x9CMzELAfsnG
-o+p+N4NjNT6mPWA/0/lIv1qDbsu8URkrtOCfQ7HkbeiGw89fLQe92rPXpx5tdkyv
-GzlJ/6FASfiSrNmJQlDV40kgwwbswi4Z6TuQITxQxQtnSASRoEJirvgFvDbwq7BJ
-utzf+PzhFyriJM+mT7llsifR/qV9Z+HpT/IpZZc47UQXz9YcBjLF2Biz/ZzOlLW+
-5/7q6GE7XC53wRaY+kqeLY0ApU5JOT4ICHHdYLheAmyPodPpOMKSGZyrthEBqbTw
-8utWvnb68Hkp1aoUPLKKsTHSQEPWpSEgmKvte2+r0q9oP3vLSJDjFXG0tPB4K+9Q
-llkOaLJ76Nl37Wi4t33f2QLUxtaeF1zfNjXEf31RumOvyjuG5rr44BPDNfJ4myPS
-lvhp0o3ISWVAr/Z4TcOWqACDYuvejAi7xpOZp81VwIcSMsl/OaA=
-=sIrL
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsXZEUACgkQSMjV5ji9
+inxJAg/8CQSICWEu6l2Ps9+1UECfYdj8SG7MTcurtBwaJiMQ8t3NiRv4YPuFa+Hi
+rgvWxcGzaR95/Kf8qKLCdxJPdho+NhYTGlWOhrnjGTYtPFfrwX0652T4bKSsLewd
+ddHlraalTH7Vkk06/byi1rRVHUI2EsXsNjqb6oBPd2pJNp58AhEB3pDNIwB5e47g
+MUcqg/fFPBgRWqcWA+30Jl0UugiMqm4iCLlX0NdNQx4obZg1DCgxktPm7oTtgxN6
+/nfzlSt3NBwzMAnxsOvA6HRtxhsSL7w1qk3NYB4iGsGbxhT1FsfhF6LIEkbmhuYN
+2MoS8OK9KHm2RvSgv6lom3DxhE26sempxbnLHn8/8x0QjSTE+c7n/91jiNKsrtl+
+BuKW5eA2UjtbOgM33RU2Jh+FuW+J56TioWYe6A8jgzYz7R+KLriZQUM3R/i1lNCM
+DGnPElMgjCK2aRiFLasHXANB/ydTkrPNVHcDUaBhpDbNoWk8O79Jf7mnaPkohQRU
+Qvb09PinQHLyJrqynUHYuzhxOzOmvwERMIa3xuhVG+0OsU+60a6W4CdoJVwS3JAT
+VBqkFbImZfsNEOG1RUyLyF019yglrpTkt8eTP9Bldd9QJutLRvyb7hSWD/KWi3rx
+6f43IMCzFTPlTEl+0mB3Bg/s32wKmpYn/Fuq2sky9GUceP23yGI=
+=OVxk
 -----END PGP SIGNATURE-----
