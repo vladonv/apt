@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Tue, 08 Dec 2026 01:58:29 UTC
+Date: Tue, 08 Dec 2026 18:22:33 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsXZEUACgkQSMjV5ji9
-inxJAg/8CQSICWEu6l2Ps9+1UECfYdj8SG7MTcurtBwaJiMQ8t3NiRv4YPuFa+Hi
-rgvWxcGzaR95/Kf8qKLCdxJPdho+NhYTGlWOhrnjGTYtPFfrwX0652T4bKSsLewd
-ddHlraalTH7Vkk06/byi1rRVHUI2EsXsNjqb6oBPd2pJNp58AhEB3pDNIwB5e47g
-MUcqg/fFPBgRWqcWA+30Jl0UugiMqm4iCLlX0NdNQx4obZg1DCgxktPm7oTtgxN6
-/nfzlSt3NBwzMAnxsOvA6HRtxhsSL7w1qk3NYB4iGsGbxhT1FsfhF6LIEkbmhuYN
-2MoS8OK9KHm2RvSgv6lom3DxhE26sempxbnLHn8/8x0QjSTE+c7n/91jiNKsrtl+
-BuKW5eA2UjtbOgM33RU2Jh+FuW+J56TioWYe6A8jgzYz7R+KLriZQUM3R/i1lNCM
-DGnPElMgjCK2aRiFLasHXANB/ydTkrPNVHcDUaBhpDbNoWk8O79Jf7mnaPkohQRU
-Qvb09PinQHLyJrqynUHYuzhxOzOmvwERMIa3xuhVG+0OsU+60a6W4CdoJVwS3JAT
-VBqkFbImZfsNEOG1RUyLyF019yglrpTkt8eTP9Bldd9QJutLRvyb7hSWD/KWi3rx
-6f43IMCzFTPlTEl+0mB3Bg/s32wKmpYn/Fuq2sky9GUceP23yGI=
-=OVxk
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsYSukACgkQSMjV5ji9
+inxUQg/+IBSnygAvoCuwi/pogoodhslFSrnOScYtH81gYGhXlwYLF+JFkgzttANW
+WBWV1zpaVYx2/lXdhjRwQuDyMxzrNPR5qaEr5BqrbNW0LOIS6aV2gLInjQ1SCE9k
+pxch6avRmxXV2xCv7aTBL1H3tbapB5uF73ntYs99w0fS2hHaYgljxSnRbkm3zcxj
+mquYrK4sX8B5sRLfE9mZgLW/VgrUXY7LaqOFQAVMuwcA74PDzJvDTbtgkkqLmOC+
+02vQof5jPgxSOIT7v/JaYJQv8YdtAKO3L/wj+Z5KkFDq4Z5UUOnvlivb8tzO9NO9
+y9XJTEukQMfMXcc4HiKtc+8uR8BU4DcYR6ayR6lPq1snW1iDm3g5kAZC2oj2w/Ra
+PB+sf3unigGlBn1UMduCljhR1jfM5H6lLrwGSk1DWEaruufbqbIV4YRNm6BDRMEV
+OX741m1OvNEBBYUTJQsK/OTsi5ByPznYaN3GfY0osjgZig2Tt8lUv0UDLV/cHVbj
+my14wNgipMM3EsujFEXpIfiQPlihC2kKGJj+KLctnBblUSvI7xWhPRpBOXIZENVF
+hWDW+4vzxt3rGIV7bIOWBTib3ZnhJ/h5VBVHYpy61pORg+7inHXOLuf+ILxB7MTB
+QrIerjrx3j+KSI1o14g0kv+669qH7rXJwdfPj52DvaUeu5sZLfc=
+=TptJ
 -----END PGP SIGNATURE-----
