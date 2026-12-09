@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Tue, 08 Dec 2026 18:22:33 UTC
+Date: Wed, 09 Dec 2026 11:18:35 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsYSukACgkQSMjV5ji9
-inxUQg/+IBSnygAvoCuwi/pogoodhslFSrnOScYtH81gYGhXlwYLF+JFkgzttANW
-WBWV1zpaVYx2/lXdhjRwQuDyMxzrNPR5qaEr5BqrbNW0LOIS6aV2gLInjQ1SCE9k
-pxch6avRmxXV2xCv7aTBL1H3tbapB5uF73ntYs99w0fS2hHaYgljxSnRbkm3zcxj
-mquYrK4sX8B5sRLfE9mZgLW/VgrUXY7LaqOFQAVMuwcA74PDzJvDTbtgkkqLmOC+
-02vQof5jPgxSOIT7v/JaYJQv8YdtAKO3L/wj+Z5KkFDq4Z5UUOnvlivb8tzO9NO9
-y9XJTEukQMfMXcc4HiKtc+8uR8BU4DcYR6ayR6lPq1snW1iDm3g5kAZC2oj2w/Ra
-PB+sf3unigGlBn1UMduCljhR1jfM5H6lLrwGSk1DWEaruufbqbIV4YRNm6BDRMEV
-OX741m1OvNEBBYUTJQsK/OTsi5ByPznYaN3GfY0osjgZig2Tt8lUv0UDLV/cHVbj
-my14wNgipMM3EsujFEXpIfiQPlihC2kKGJj+KLctnBblUSvI7xWhPRpBOXIZENVF
-hWDW+4vzxt3rGIV7bIOWBTib3ZnhJ/h5VBVHYpy61pORg+7inHXOLuf+ILxB7MTB
-QrIerjrx3j+KSI1o14g0kv+669qH7rXJwdfPj52DvaUeu5sZLfc=
-=TptJ
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsZOQsACgkQSMjV5ji9
+inxCIw//b5tJSfCUlkpsG74+QdQmnv4SNJJ+tccSAfbR4X+J0aJbiTzKa721TkSc
+QVKMDQuYKx+sr1pWGEEFRWZBYtaTxaEF0khzuR3oRPh7BjpSiYkoyADXf1XKnZxC
+OE4WC/oCY0zF3+MfBVAnJlpSe7KNSYuLi1/Tzm7aKGt1XhpteQKfLlj+sYTCnt8t
+PgfJFBd+Z1k6Lgw1lHjDYujv6Q8PR+6LWgEw0J+m73a2F8eVFkZfTOmdGygFgOgN
+Unj065LOwTx5AFbL0oVe+ExzOIo/BLKo0AbGbyhgsIohSXBwVnW5M8PoKbdv3T4h
+Hj7DPaIAxc1UeTm7BoEFH4pbdB1gFmm71lvpoZnIA361py/iRjWmnO8dxLqwDon1
+v2KtPOXoic+r/zh/WJGLwBu8qfQUC/1pOpIBq2JO8+ukvd3sYVBfEsxkNqSAUpGq
+Me4Nkfz3l3hNhYvmGPL4HTni6Lwsy6JCwA/8caFHtQG1Ir/SidjZdhZcOJCEldoI
+70DSZCLTDwmZAYKBtL2N4XHfuJVWfhzuZT37uoxR/eQsd6FIkhHY7n1SeO6Bhid7
+gnyCAvLbw3FZj/kxK/8GIabrDi/d7cn3k8D/KjtORE1eFk1tFJEZJQ/a+TiDTjYP
+f4Za13ydmF/xWHlpNKBbCWzzQwiOILo36EhZHBksnc7lIsQflII=
+=M66O
 -----END PGP SIGNATURE-----
