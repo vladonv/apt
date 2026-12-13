@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 12 Dec 2026 09:32:49 UTC
+Date: Sun, 13 Dec 2026 04:23:58 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsdFMEACgkQSMjV5ji9
-inw1yA//c8B53SuJeluEM9hJVz+O/rBOs9x/aG+e4qVyMNoUaI3vZ65drh7+yU8S
-U+zlkuKppXq/hk+YjC3gW2ZPTlV1ju4Zc4GYzzsZj4SH0JFW8lfjpdSsSJKAlmM7
-BuOTZJpfvHzJu0E2HItXiDKhvYY+9iQ3pEptWVRm6AS80VxVPcghbG5Fp2ogE+3G
-YXA9Qe4oG1wxJkcu+J91bljDFrTTngd7hTBX5WPcH5PIOfOLSEnYT4r1R9ZWi2xx
-vQEf97jOIVfwti9Q6UQqOvxxsIYJtYVm6r4czrtuG+um23vP81hwrY6wUCxlR7Fp
-rbD+gcntUn1EynjxrVMwXsaRXO+tFoVuBMPPAUEhomA4WAXnbJuLXgjwhR/3J75F
-3SQE1W/8btnf1i+F9m0L8rz6mqI8qMBD3LNJsqJvnH7JprpSFHFB/3BGj8ciz5am
-G50ZNWVZLwU1lQBrodkSqiYOrgu0NXsgzcTwL6NGdBpbrEDk71JejDh56QoxPbWT
-abHwQo57JPBU/AcRfbjWUYans63p2CjBlSLcid6s0x043hH1KeBwgk0CuWhguiy6
-BRMPLBeI7IbONNPBn7TofrF1m0dwOiILpTArXrz5SA/TcOTsGL8QJevoOt7drJJK
-RC3lU3DMhLNo2a3a7ChsnI1q9UBptkEyEiZWt0kjLQEthLJNuOQ=
-=h2QY
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmseHd4ACgkQSMjV5ji9
+iny3jw/5ASJ5xd9TyV80Cn1zGy4H8qcyWu5EQ/r0PqmqTUkcXRjqdGCZFANCZYnu
+bN6wTB2KD2DQmRlgXzm6jR5UMefDRs60duHloyMaw0rioC6hITyUrYz493pxynul
+d4Xnp+WKb3e7tR1OP1PgZK10xnbP7gTdb7kco4YYn6gh7n6mhMXDJthD3gwlScyu
+k1b+XbsE4m0enLs+6u0uyMEFQRes9FyA5J+BKq3Wb3BGrd2+oRdIIplDYMHaj1GE
+ZtzT5yh3HFSDVu8xFkTud5o3Wb1yiGIzTiSmF1fPE5ha3d38HweJlGoMepLnmjzF
+6vnemBZuW28l4OETtoFRir3F5j/jaFmXFhXi6ExTSq3CIL1Zhnah2e9/cE1a0Jom
+KbToDlfBiHuVcXJbXFO6o21EHgwNTOZJOnil63TC5r8QrKkXHgpmXqlNCGPfDKBw
+gj2dRfjHw3BhOKhrCaKdrAVN45zWeHU0uf0ozTCqf1oT1L6ClQYllNyot9fJ70OJ
+qnoW/lJFplt6NIpdT/ZtRTTDWyK9V0EIdTT7TvdK/dkPZ8g6ptZYrLbJsAc8ofmi
+kvZgsHQVsWfPEZVv9Z3cs0G2qWrUAsrPBC8jrf6WVoyXomTyyd66+iIcCjUNnxhK
+R3QXT86ro63si4/OZLlHqzGfzltfUomGRl7H+oSmdCqbsAEM9z0=
+=FraK
 -----END PGP SIGNATURE-----
