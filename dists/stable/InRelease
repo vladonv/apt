@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sun, 13 Dec 2026 04:23:58 UTC
+Date: Sun, 13 Dec 2026 21:31:55 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmseHd4ACgkQSMjV5ji9
-iny3jw/5ASJ5xd9TyV80Cn1zGy4H8qcyWu5EQ/r0PqmqTUkcXRjqdGCZFANCZYnu
-bN6wTB2KD2DQmRlgXzm6jR5UMefDRs60duHloyMaw0rioC6hITyUrYz493pxynul
-d4Xnp+WKb3e7tR1OP1PgZK10xnbP7gTdb7kco4YYn6gh7n6mhMXDJthD3gwlScyu
-k1b+XbsE4m0enLs+6u0uyMEFQRes9FyA5J+BKq3Wb3BGrd2+oRdIIplDYMHaj1GE
-ZtzT5yh3HFSDVu8xFkTud5o3Wb1yiGIzTiSmF1fPE5ha3d38HweJlGoMepLnmjzF
-6vnemBZuW28l4OETtoFRir3F5j/jaFmXFhXi6ExTSq3CIL1Zhnah2e9/cE1a0Jom
-KbToDlfBiHuVcXJbXFO6o21EHgwNTOZJOnil63TC5r8QrKkXHgpmXqlNCGPfDKBw
-gj2dRfjHw3BhOKhrCaKdrAVN45zWeHU0uf0ozTCqf1oT1L6ClQYllNyot9fJ70OJ
-qnoW/lJFplt6NIpdT/ZtRTTDWyK9V0EIdTT7TvdK/dkPZ8g6ptZYrLbJsAc8ofmi
-kvZgsHQVsWfPEZVv9Z3cs0G2qWrUAsrPBC8jrf6WVoyXomTyyd66+iIcCjUNnxhK
-R3QXT86ro63si4/OZLlHqzGfzltfUomGRl7H+oSmdCqbsAEM9z0=
-=FraK
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsfDssACgkQSMjV5ji9
+inyyGRAAg23s2b+T4zRt2KSKeXiKYeSdS8sRNGZIi7DQzo4UX7vPYYk64IHDanUW
+tDG7XjQsEsUWUFNofizRhln+/gTdHvHZLglSTlu8BE2hgvCjBho0oARCaurDUb6G
+cg7KriByCa6U/mGRwcB0h4Hdv+2YtOw7iJCu37XOtqPQ5UXiDWjaETfT1mKKT4mi
+YJTlB4JK9CaJJdhxDt6ir+9kMTv9TAHzl/PhEeNvD1EhwgCvcIIi6zk+WGS3ahEH
+rUNhLIhVAEh8fUb3CP4ipVza1/szz/hWksUd++mwmwk1BRIgAUixA2Enr8znbkkX
+eg0c8m04LyOyYc+Q3ItCLUPSsnFik0iHn238KLzStoUHUZaHdW7afFyRbxE3Oo4K
+aJSOO9H6W/msbagpJ5+5Xuat8HNy3b35f8UcwT0m9F3osAaexf2oZ9tBqQE5jJJ9
+tS8p2tadSNkjJfPQqUuZIMAp0/7YDaCWtdZsYbKXGjs64dgbar/mRQBTRz4rgpbc
+CIeHu1NErXJJQxoJ2SZ0eNTJWGub3Y6eZ7Ma+2jCrdIqN+Oxde/u8SOkbNNbNGys
+fmIkoQXnaz1WR91K+wNaqQZz/sTX7R3yKbeNUsztKK9P0mazL0j89Lyiborl97vy
+huqJVGor9A/0CwabXRHEj0EJ0VcRBtSK56KYKzwZ0NYRKbCOw+k=
+=/hPH
 -----END PGP SIGNATURE-----
