@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Tue, 15 Dec 2026 13:54:48 UTC
+Date: Wed, 16 Dec 2026 08:32:32 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmshRqgACgkQSMjV5ji9
-inxFRRAAusctG/Lcywa7OGWXZPiBG8SInIGCi2W/xC9CKF5vdkifAUyNVZBJ8wZn
-AkeWbc+sM7tu4IytLCr1c145k5bJ8R0CBaNrUBOIJf9jFy1JmW1HJOo4HjwQiNe6
-UYq8HmwiQxa/tOggofpfdmi59aoeEIaBJ0ZKEMZlOt1407XW/AfeTydNVRMw7taT
-hP6iTOAvLbhWI3o5aPn9w2bdqfS0Ek9MgQ6aMtvLJxl8+QVsg27E3IVaX3PHjWzV
-olcglnCl806QE2TzEDXkKIcWjFw44J8+MQ9HjhJd5UaojWur7PsomKHd9tnlfXKu
-ZUFT17i4fDtw/FQbr26SBB0Jskn/Elff1S8UPG+wkcMpQb7X/a4G4H1lxV1j/QLS
-43YBi8VMfB5sZeCc6SePNuKxEUHYBBhRIzajuROjmBmrt8us7GBQk46Vy/3aWd7d
-eSrrUaiKewxLb643Uy4Xr41wI473urP8DoYrkVOLexu3wDqxs/ue4EaLtyqHwkhU
-3RvOO7WqdEziPgYD93A5zjG69veQx/OHHnWln3n/QSk3xV9YPv6yXT1ggvKumeTd
-RTTaAn+g98agwUcZIH0BQLJ7//mCPBnVkPsOD41A4sHCbG7njw02HAtG7OKytCqj
-7ROfXX/GDNfX0ixVWweN+9E762gr9tFZXn3+L6fwXp4c6o52GMY=
-=rIls
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsiTKAACgkQSMjV5ji9
+iny7CRAAkvlBAvJ8+jRJ8zap8J9Wd210PeIDrLT6Q4MBM/r9kCMBhpDe431JVLTW
+FJL/g6c58IWDZ7xwzw7ECn+n11Ro2H9zLtgM57HCcX0LemXxeHnLDb8QsMLQM/mC
+LAyeXySXexRlhRuAJ38Wm0641gBPmTliOWevPWto4TRuLEh9rtvlxTnsHn4Op21K
+KoUkvJiyWu3ZXVwy5qNRigRyvyZg/EzzWkCIQe++ZeQjj2t0Zaj9aCPKtBT7qZAg
+YGKagpPO4xBQqKTqGNeltg9Bc73O6uHbjjSlOKIGmW+ViMNvb3G2ZjAIqsKu4D8q
+AlIvfiRKdrhKA73RCswIxlT2HyVCvIKUsNqu341I1QiWSX39FhcLQyG2LjfCnK1a
+1AUTQDpr7/sVY5L+qMWiD50kqpet/+ewFXJbzv/CHu1COMYfkmlS81VeF7g02CTk
+j3xZi56/gMuvJfe7O59nIXJhpv11kdO/AhZexPLIPsgUIs4Cv/BB1I3113+fgd/x
+JEHtzPL4ZCEhF2Z0uLbk3Upqh8TCP0z0GGi1WuCelSnbTd8Vg6slNtN/nKjuVvkn
+eJ83GLtSNapZUKJ5n+gs9Tr0aXxTLLLeH0u5K5a19ezcd2CZ17n2cCXMMeMRigJE
+arkhnHvQbb29mLSaed+TWxmxqr5yewIh3KwBanJh6TGuKoazJNg=
+=KoxL
 -----END PGP SIGNATURE-----
