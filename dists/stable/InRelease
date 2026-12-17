@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 17 Dec 2026 05:50:19 UTC
+Date: Thu, 17 Dec 2026 13:00:57 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsjeBsACgkQSMjV5ji9
-inw3Gw//dVU+ptftk8aAQN0h5RdzrC6muyhZlT9l//Fa52R/ecaKVKLVdPAl1IXz
-Kabn55NIp5VSSevoi5zTZvzPcsJSAfbALIco13URM+ornFLSOGzpCFpSerAdOJQ3
-qFZEqTzW5ZHvh70VS4PuccEBkLTRthc2rO7z/2HEWOxh4wUFnZIozBdZxbHl0YHO
-a7lBYQxv0GIV2ur6Y2GTA8tk3weio2BoQaVT51qxfyWYhKFZ3yoOnS/nCqNZhMwW
-k2F3+KEL6lkfU3re5RzZ3jAad1nZ0g2LJWZbbpYr4+2b1OnlutysnSv3pdRBf4qw
-uw00tL5ZYlwjyJz2+zuERhMLLdzVKjZMYJlvgwAv86988eemeSNNsVKRj3PoYj/7
-TKc4BYaDFIPIYl2bMxhkflKmyh5ALuE4aYq++NfvAUtlG6t1t+Zu6I3RK+/vpPXX
-pdAh3V4miQFcwL5K0Ie7ILJ418aLsJELVq9BelZxakC8d5etSMY9FigXnsnAeI6e
-IRECX3wFGLkIDp0q+21Uz5yZuBx+W8YLehsFGdH9nVEXUrZ+WtB7P4ILsn/mv5Zn
-KoK80HUmKfWc0vcNsQWtXdge2KZsQyYVWVpQxlLoNqhysNPPo3QdsXbwCOO0TFjp
-QKflpXylCL4Y6FSrka5gOc+X7V5yJn9wKe2Dx9JkhIQfl0bGO3E=
-=bKuf
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsj3QkACgkQSMjV5ji9
+inyE7g/7Bant2J2jdT/OM8qS6+4ky33vYJ9euoJGAokHVvtgGNfDyRTgefvk9Z6G
+29NTebZYrC8AkeVFpNdaogeu59w4w47I8HGQCQTtis+/ZA1tc9dEwu55JCoVXGOl
+seRZx6YzzF7XtYltFSTelQawI/gY7uQpJRmZuzXyd4letQGW6KNAKs5N6RK9Lcu2
+PcOI+66AUCqpjwkwtplCFTBlEFoHbT9nWCfVd0H7F6ov7yten//Ujpj37151tacf
+ei3iH4kYOF65AvIMSKuQVYmmSUC5YHthLEx/nl+webz3ytMwTw1q1AQJSr/33tkM
+2swYSX/7i26r0+chrXcwgSj5dKc7cFX9WtGZuZttFt7KsuRadpWjTVDBTcXaAG5s
+9PWMG/otWbxMO3UHTbMH8ULQ1G5W9EVdXLIygK9NgsJYdtN7A83sPQV2Ws9f3psQ
+00NbCTDpNd4eDGORcwH5K8gEcdK7odvoXVgnk/T6sVwLm4qY9fRNQ+1soW3yhRud
+mHQpHR8G8Uu1OQTYa8QJvsC+QGcCmCNhiONGYzJkHH6komaPmCfE5F5NdneFIejX
+aLq/qR0f1M4aZ1STEGbhTPMFvcpHhCjR+UZlZAZ/QA96PelzPplSDBOez100LQ8h
+CEN90utRwajJFBiQ1GcD6Crp1fkwIjC2/Ec6uuA8eWPDj/NFgFY=
+=jsCt
 -----END PGP SIGNATURE-----
