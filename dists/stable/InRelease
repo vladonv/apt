@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 17 Dec 2026 13:00:57 UTC
+Date: Thu, 17 Dec 2026 22:03:12 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsj3QkACgkQSMjV5ji9
-inyE7g/7Bant2J2jdT/OM8qS6+4ky33vYJ9euoJGAokHVvtgGNfDyRTgefvk9Z6G
-29NTebZYrC8AkeVFpNdaogeu59w4w47I8HGQCQTtis+/ZA1tc9dEwu55JCoVXGOl
-seRZx6YzzF7XtYltFSTelQawI/gY7uQpJRmZuzXyd4letQGW6KNAKs5N6RK9Lcu2
-PcOI+66AUCqpjwkwtplCFTBlEFoHbT9nWCfVd0H7F6ov7yten//Ujpj37151tacf
-ei3iH4kYOF65AvIMSKuQVYmmSUC5YHthLEx/nl+webz3ytMwTw1q1AQJSr/33tkM
-2swYSX/7i26r0+chrXcwgSj5dKc7cFX9WtGZuZttFt7KsuRadpWjTVDBTcXaAG5s
-9PWMG/otWbxMO3UHTbMH8ULQ1G5W9EVdXLIygK9NgsJYdtN7A83sPQV2Ws9f3psQ
-00NbCTDpNd4eDGORcwH5K8gEcdK7odvoXVgnk/T6sVwLm4qY9fRNQ+1soW3yhRud
-mHQpHR8G8Uu1OQTYa8QJvsC+QGcCmCNhiONGYzJkHH6komaPmCfE5F5NdneFIejX
-aLq/qR0f1M4aZ1STEGbhTPMFvcpHhCjR+UZlZAZ/QA96PelzPplSDBOez100LQ8h
-CEN90utRwajJFBiQ1GcD6Crp1fkwIjC2/Ec6uuA8eWPDj/NFgFY=
-=jsCt
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmskXCAACgkQSMjV5ji9
+inxXFhAAii2noA6xsTZzbkSk+D7aZ9M9TSd3AT+uZEUh4UUVmAQM/V0oZ2KbJlHm
+5S1daVuRIOtMVe0+yvhhrd11A/PbUcTCAT9/BxWy/v02PGhpdbBTTRsewYNLnFwy
+ngU2mEKs5kjPM51DZusJ5Q15WfeRx8KFdCSF75PRCVqDgFu99gJyg2E4l9q8Y6Ip
+WMrr3U2KV6/VfrKo791jxs/doW4CyHs52/4jM0U9AJlDwnsUclHn7ZnY2ktK2+Gc
+4uC9Ngpv5LRtWxAL3QwOr803D1SB75hspSBBQRgsXioUoDtwAPC2uR09Z/p3i0bZ
+9sqsxxo+B9f/lNTcBLacaFATtICObJObopjadWsR4kF1cmTfbPWKTAy1h9SwKL5y
+7DciBDftko30GoGbAzangTMS8+axh+Ppt5EurVCbclJWyVBnXIgxVmWvHordr+kS
+3lxRfd5iNd61kXfyjScZxhbPlQnc1AYJydmaalqhNSLNe1qJJIkRqBQOk0G+1JHg
+wUEG4x7jCCh/j8PA1Y3t8wHDWZxQg6g/QEH6tJrXq09GyrP4YP7fvRmU1d1btiyY
+fMmghFHcjVxVkeEVbH1eQUe4B4Tz2+TkhIMh3QkqP+TTIv4iwnKniFA/ewl/pO5z
+/Gh7DhwfYaehbo32TIAsD08B6nQJ9PX1RBIG3+Zkp33KVPVy+Zs=
+=XhPt
 -----END PGP SIGNATURE-----
