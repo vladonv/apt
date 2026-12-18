@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Fri, 18 Dec 2026 05:20:33 UTC
+Date: Fri, 18 Dec 2026 12:43:09 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmskwqEACgkQSMjV5ji9
-inwoZhAAjppXb1emybBfd5hrsMgz7AU87ZgI/AWuwUv5vEwB2vZfH42l1hI7Qvap
-Za1IpY0Y8VnS7Glb+T+2vL9T1xW6AcUSbICB/mXTauqwkXp9gjGFmSV2wpRTacqa
-czlDMPCFppzwGFE0sQxONqFNHXoKcf9alM4yrxQP0HWeT/1Q/SzSgyJjxXST8QHh
-tuLAhO0lGUcCzmiIbIRqPbfILadJidF9+l+RvHWkuJO3SqedMfE1MBV3dJVNZ3f6
-ZWShjXE4HdH8Bz3stoWlEUIoaoE06IBTaMiLPBUGThCaQGUJaRW7vdzEMxdIAYbU
-hB30E848TjTkt2Oa6eQgcWkiIQHKL1MhjjK/xAFvQsl1UKL2ndpVo2Q0IWRgZhJ2
-GVudQGczzPa2MNRZTHQZo+zCZgCk+uXfqUFOlbpzlJWXu6vRoXN4CR0IhyiGT7Vq
-5GoFAJFgdvcMBb5juDm+v1AXpR83JT82qcQoa47ADHBR9ESt+4XYCgmr9DvfNuwT
-vxh8p+B968xdP4XSpRygpFYAzsaVm5e0NtIcGUXuEIztgD5MQPjAOuJo9dWgmoHR
-XBR6V7oLWMUuMw/NWBMEb7Q8QxwZ0Jd47AgEVL0T6Mk6askkBZzozgAwhm03tPDM
-iuv8xKPZvio1NdC4+m6YadxKhStM/IYrjqmlgHcUDdl4Zh9/1bU=
-=kNdh
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmslKl0ACgkQSMjV5ji9
+inykahAA0TKVkKxmduTs5xhKGLyMbpi/B68/70YPuSuceNUxhwaT6QKpphOtTBGk
+QSUhSSKEJ8eHdwVkd5IdNVkIaEBZq7nmcwTgWMW6yhhpWe+O2CX3DKlmkQiXk62o
+qy3p2Is6l0DmNcT4XVKX2/PDVYjW1ISB6/trpcyQLJLnHHFf4j+K9Etavn7h3ruR
+p3TDIrCsTvmQ+0oHio2oqI5x+q6W1aajJlJqTlKmUfYmI2Ub2jztoAwX0tOb0dOW
+uj2c2Ah3LegH9hftBZlizme97kVZM9ZyxVzU4PUiej9dj6alDRx4a6KnZI8j3cOC
+kg7RPOzQKQPCoociOkI61SxZxj+XB5h6/lXbLJ7b1UCFi6dVfzzchtA5OMCiOtEN
+YMSDRx12Qhw2mU7W1J1uKtGzfDgW8bLK64IpTAokhmKpygsACzO7XGy+c4I/cZKq
+y9/lLqx/s6h4egnzKlORy+UoIYfBfymDuvc9SRRnUdSnx2yd0EHrY39JwZqZC3/o
+dr+p1D7UYnYinbXzczICJRMTjvoHsAK1nteKSOS5iys5oWLkIRgJunPF9cewUcqg
+OqotDIXige20t+TsZPhRq1KIMv+Kw5UpYFTQC16u5PtZ9F0u18GIEuWueO62Rgix
+NfuXEWQbUvea4qzmw1y5ivaSBIM8xFiqf1/kj/jqARbpMbhj8mQ=
+=zooo
 -----END PGP SIGNATURE-----

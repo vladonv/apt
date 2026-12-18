@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: bookworm
 Codename: bookworm
-Date: Fri, 18 Dec 2026 05:20:33 UTC
+Date: Fri, 18 Dec 2026 12:43:09 UTC
 Architectures: amd64
 Components: main
 Description: vladonv packages for Debian 12 (bookworm)
@@ -23,17 +23,17 @@ SHA256:
  75ad2a337149c2ff8ce34ce4d7699ca7ba2f6b0a953c566f41aba8c463c4b780 155 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmskwqEACgkQSMjV5ji9
-inyjcw/+IXnuPcE76BqE099oma8vGlAdo1QjKQF2VR231SX37G4C0KJzZlwMecMN
-zaPV3fqC0MmyBa4JKumzmtJonshdSFhDYfQJVP5ot02iZCB7Bj23Dce5bEPL3EDD
-MjYhNpDGMAHT1EivYfPjvkoC1i0e4bUYbNF7JFZyo1XyiQRz6FlyF+V/kG8x/YPG
-yfBCXp5cWJi8BBCMEDtlMr1xs8jxG3C1a5Y1pFNyJj5NoZ5g8vVSIqabPR1RaN+t
-S5K77O1NLMcTby2o+vhk5OGc8KSRBRkPIZlZjjhIL4SI3RLs2zAyecsFWJ3hNuax
-2mHNq5vjEmfYDau5fcwkPLsvINPR2Nd5jUBAFfJaJvw0SN9i5gqOZmSRMcUKv2GK
-Qq6Bga5GcTXrAL+61jh01aEJyq9hDNZRHUrXOwjt5e9bX/kJh+CQELFkR0H5iBGt
-10/ckO8W+NziFJWy5U62hHRpd1CvaJ65F0+59WXceeO4Inz3scSIdeuJuv5uJ8o6
-7+9Aa/hwYIo9P6+O42FBovxGixl9lDwH75VP3Ihgtsa6oSir22oG4omX6yIF/b82
-4ay3Q7J31XQgOrTqTachhCGKo7SQZjwUeWJibwDLkIKvB6whSlhMojYmCECMYds+
-nLhagkSTVE2QLEtpPG3vqad9QgECMy1DwbV6Jf6qOzRXBqXNYG8=
-=siqJ
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmslKl0ACgkQSMjV5ji9
+inxslA//fn3vRuhlydrigSMkId3vXt9ZliqCLjX1s1BkDRFHPbgSWWoJTLguaxh3
+qY79yXL6XCQEEMM76Ovh9faGcl+LojqPR6ugOv22lhwyogDBD7CuhGF2ZhJRqmVv
+vN7AfYiPY1G/QRz//Q+w2WMSqpVolnkjM6BVtEyKttKE5mMPKFfEEciSI7U19I2t
+/CyXG/a0l0zfm56tDh5rzL+GA2c29a/a+8rwhnNvqFm+3jOqyxJ576u4N0mbvogo
+zx/YwbUVv1BYBz2QEp/T0F43FEGdT6669z1fp7nsR+Ugg9EBhBMBMcXA9RYgSPLF
+gSZgabXQ7jqMRNjDrym/m7sgVs2O6etmuQolnvG/EYt6/gXGph8xboZgraf+KKUO
+Z/fXFwXErA/nsbiBRj85D16zt1QGLv4NQUypSGGiO+I4YPKDiOz5y+iwGhVuS8Vl
+hVT526q7wx9RX4A9LPPkaNLXRRLxTjziWzMgZwJ0rLh3ajkIsZ6z7IJckrVnSx0P
+tOkqicUl0osHP2izAFuDnbO6YTYj/DsYuqPo1zT1LevAsMiFdyE/hvPFD0o/7R9J
+rhw0tD7l5iaj6SfYC600WOT9U+Uqrf7pNVRLBTX3fxj04uUluYhrgE/vjXTj7EGF
+toikymzlhClR0wVNQDZW6XzP7+ZP+R06vK8LSIbkkFbRoQOlN5s=
+=GRHp
 -----END PGP SIGNATURE-----
