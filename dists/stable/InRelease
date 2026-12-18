@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 17 Dec 2026 22:03:12 UTC
+Date: Fri, 18 Dec 2026 05:20:33 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmskXCAACgkQSMjV5ji9
-inxXFhAAii2noA6xsTZzbkSk+D7aZ9M9TSd3AT+uZEUh4UUVmAQM/V0oZ2KbJlHm
-5S1daVuRIOtMVe0+yvhhrd11A/PbUcTCAT9/BxWy/v02PGhpdbBTTRsewYNLnFwy
-ngU2mEKs5kjPM51DZusJ5Q15WfeRx8KFdCSF75PRCVqDgFu99gJyg2E4l9q8Y6Ip
-WMrr3U2KV6/VfrKo791jxs/doW4CyHs52/4jM0U9AJlDwnsUclHn7ZnY2ktK2+Gc
-4uC9Ngpv5LRtWxAL3QwOr803D1SB75hspSBBQRgsXioUoDtwAPC2uR09Z/p3i0bZ
-9sqsxxo+B9f/lNTcBLacaFATtICObJObopjadWsR4kF1cmTfbPWKTAy1h9SwKL5y
-7DciBDftko30GoGbAzangTMS8+axh+Ppt5EurVCbclJWyVBnXIgxVmWvHordr+kS
-3lxRfd5iNd61kXfyjScZxhbPlQnc1AYJydmaalqhNSLNe1qJJIkRqBQOk0G+1JHg
-wUEG4x7jCCh/j8PA1Y3t8wHDWZxQg6g/QEH6tJrXq09GyrP4YP7fvRmU1d1btiyY
-fMmghFHcjVxVkeEVbH1eQUe4B4Tz2+TkhIMh3QkqP+TTIv4iwnKniFA/ewl/pO5z
-/Gh7DhwfYaehbo32TIAsD08B6nQJ9PX1RBIG3+Zkp33KVPVy+Zs=
-=XhPt
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmskwqEACgkQSMjV5ji9
+inwoZhAAjppXb1emybBfd5hrsMgz7AU87ZgI/AWuwUv5vEwB2vZfH42l1hI7Qvap
+Za1IpY0Y8VnS7Glb+T+2vL9T1xW6AcUSbICB/mXTauqwkXp9gjGFmSV2wpRTacqa
+czlDMPCFppzwGFE0sQxONqFNHXoKcf9alM4yrxQP0HWeT/1Q/SzSgyJjxXST8QHh
+tuLAhO0lGUcCzmiIbIRqPbfILadJidF9+l+RvHWkuJO3SqedMfE1MBV3dJVNZ3f6
+ZWShjXE4HdH8Bz3stoWlEUIoaoE06IBTaMiLPBUGThCaQGUJaRW7vdzEMxdIAYbU
+hB30E848TjTkt2Oa6eQgcWkiIQHKL1MhjjK/xAFvQsl1UKL2ndpVo2Q0IWRgZhJ2
+GVudQGczzPa2MNRZTHQZo+zCZgCk+uXfqUFOlbpzlJWXu6vRoXN4CR0IhyiGT7Vq
+5GoFAJFgdvcMBb5juDm+v1AXpR83JT82qcQoa47ADHBR9ESt+4XYCgmr9DvfNuwT
+vxh8p+B968xdP4XSpRygpFYAzsaVm5e0NtIcGUXuEIztgD5MQPjAOuJo9dWgmoHR
+XBR6V7oLWMUuMw/NWBMEb7Q8QxwZ0Jd47AgEVL0T6Mk6askkBZzozgAwhm03tPDM
+iuv8xKPZvio1NdC4+m6YadxKhStM/IYrjqmlgHcUDdl4Zh9/1bU=
+=kNdh
 -----END PGP SIGNATURE-----
