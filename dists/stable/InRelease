@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Fri, 18 Dec 2026 21:58:16 UTC
+Date: Sat, 19 Dec 2026 05:09:51 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmslrHgACgkQSMjV5ji9
-iny9Jg/8DaVeZ1T4A0pB77rfO3OC+LJuwWgdUZGxNtIWkhNB8IorvjR0BorzX3gP
-+xbbw3eb7OvKp3kUCUKmp6nc/5PEkjOCOcKk9+VS0RnwW+6NJ06mCJbrBwUmDJOA
-I7OJUE87Q5svT0Yd2FwfE8IsP8+NfzWVTq03dvOT6+fOuZhhl2d4ZmBEgfTID+so
-WXAvJQ22n0SOPOe5uP6YFx1N5Z9mfiBuADfnqWm94WDU5Dm2o/oipaD9PhPkXCjy
-nvP342mhvPq0/yWX2XKxT9/JUJ4GbqDqOWB3xU5wT4uI5NgMmn5WXiNa6hO6GSzA
-iEP3ZDZR53PGaIcuxG3ebwQJHvIfQ9tsOIphhmb7MM4pO/Kn1hoGmJ7tgYg5g5NM
-R6wr61gOveb72TWDuuKvNT/viNslxUw364q5uwbHdwXhsx19Tvs6Qp1kv/l12nnW
-4L2Vc/fhIwn7AAJ3N1JaO07nD5Xlu2ddlDpt0u2NUDgm6/LSSx/Uuj3ZU0yWyOo0
-cGzXVuDRBKT23QhVefioyNxnzBuuxvr66ohIjJXHqAi/XYNsxNbZcVRyPsIuZrIz
-zqsqbdb5eQvUZHtIy3Mo6W2qy484aMUQnBUah/5taaDQ+ZS3uDvgOIENDoLjDu/z
-xKzMxNlNOJ5dXnEi3vgRKk7IST+ohlppPDjje2tjf/oUT8KMnKs=
-=MDme
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsmEZ8ACgkQSMjV5ji9
+inxC/BAAmEm21XOAOt/idU2gxK27skyTbROdOchygK7v1TRMI+YmOUYDy+1LSz7R
+Oh8VFoKhZa5uOilOY2qc1vHQUAPn/kIEC9yHtcZyx32QMdtjzaitrbf1eeWBAYF/
+hwvy23mwIYQYwsxlkCqP0HUiyry4nTew/zd5w8itm3WMGXB2N0bo2HGBiYALAF19
+OZpzwYUAyDZ3TbNRgf25zXoh4VxDIyxxjLk6gDgfdCpQq35X4Eo76mJHsk2d8k9C
+eMuDtRFKXv1FkniAaMqQAPT6IE0SFigVmpHIHemV5siU9UMfK7YROXh/dsJ/HesW
+t6IsGbcH78MPUp8FK9rOYUA6r9Ywh3urRP762eEYaQ/10CaBzQ1s9eq61kuqBtu7
+m5BgiGgshwmasn36nyN4FLJeUXp5YjScUqpk3E1KLlkPivTyLLuRm+DSvTZlUO5U
+bKp4zvY1QXdSeD0SxrVcPnDBMNDTSCt2daMCZCjcfJXR2NvcDM5s3uk8bmxsvaWB
+//TZf4SuPa6J4qiWr0eeckAFo9f8rSteRYzZpzjSLKBqBp54dAi/Tk5uUIrwn/7T
+4Q+3Z2zo4vPS32sxvFtSykC0bcO1HeshZSSK4EyUXRMuXopCZJ8uNSXFIK419mG1
+rC+qLi/iAz+U7dh5LS04KtdX9x/zqpIDgNRvVdit2w/xGiCKM9I=
+=PhTY
 -----END PGP SIGNATURE-----
