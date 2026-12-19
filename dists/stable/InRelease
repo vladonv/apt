@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 19 Dec 2026 17:02:39 UTC
+Date: Sat, 19 Dec 2026 21:16:40 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsmuK8ACgkQSMjV5ji9
-inxOvQ/9EdaSzje1wQ94KVGDJ9uLOrVaRwfJFpy5A0GCmwHEN1RLRoqJMS/nnYm4
-cnqBNr6m6ysRNbnKjwH3sXT8k20ByRG64+VExgnP9pUmWW5A2RCiHtcWM1PBKXX2
-TS3ol/tHb+YcLWQ3W4tv6ks2QMTJgqeVZa5b1mmXncGqMBGJIf1RzbxKAz0gvyx/
-L4iNVLofGXWCOPsqRxL9B9nuhFYAXMy+1hQrPFdKtG8HAeeBhqYAM4gTPe/YqJg9
-JLyEA6NifHf7ez7XGy7AO5SgQ/BP7n3iLYfgh+mC+QAYiIEd3scik80OwiUb/65J
-AMC82hHaIZDdRcELXNLz+gtsi4kbIDRdiKOVYh46orcpDV+6jSjdS5J+cePnx9qY
-CuAGVU7SWP2GUfNN9uCgYnkgBnVP1WreCwdF+BUC3eAS0sGN9chzFabZrAXtu3rE
-nc8qf/wuVeWaW2erQlQMEKTfhqALP84oRszJJZMoun0PLoYCBLpexWf1deQskKpU
-gQfq4wh2yKwztHJorTDdZpYwGwWJwvgzKmgqeL34L1ZQ8oBLrXRC7TX+HmKtmu1F
-XHHD8ZMbZDkQfVedIPlMrOhbdQbxQ27kxS/H8sJfZhajFrS1ZuVpO6hhvjxus022
-tLCRRs67tFj5e1HX1maVdOnnWvPn3kbmxKggbu/jL+A2+Ge0E5U=
-=JP5z
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsm9DgACgkQSMjV5ji9
+inyx7g//e2h4q961bMwPuBNtrpiaCaYlQLxoMSqe9VbELiEP9Evr2uSI82tfXaku
+beHrJvq8LiRR79qK9qAj8QT6l2ptPdCWU6a3kgvnj3OTcKWqUjysLOBPsGpNfoLC
+inoEhJUfbkre4mXewkTK31cwQ9fxDPDucrORJ4qJSavZHj7mQWcCslXvIToXLtUU
+q5RZwQgZX0sYwr2n+B+cPnaXK6PsOAaBaFCmLf4MByXiB1JsnvpiovUP+q7291vR
+iW+Hp+1UEtA9UboNqNeF368SbsG75bJ6Oy3lN/B8eEulG/0QgV5F0l8PHaTAjJs/
+UUo66r1p8djRLZ7SzHO4OrtJiZoSdHl/1xu4jV25McIAjbMZSGwkX3SqLccbf97d
+tFwEAGEEN4jzYLoHjJ/5ghF6pTnH/fihAZlhNs2puf7+dII3z8Ap45wP0LQ4piiS
+FHVyOLDdPOyYh49UvuTzdZUaSSO6PQIVWPdGEHiKYNm7YEui442brsz99X+64DHy
+1XNlLzXkrpGdkTbyKGu74Fs0td5QXnZkg/HFJo+EYJIxuQH0yuVWVhCsU2vcESxE
+WqhT8WUqkmEZuaXVG5z0YeRrYg/zQrKdgHmpw1FNkVx7hkBD1rQ2fYbf0Rj97Bqo
+He2Ug/DKHhp+Gb/0U2qh6zLeiv09LDBdYuZ9dxpcba9Yphp2eDc=
+=co3Y
 -----END PGP SIGNATURE-----
