@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sun, 20 Dec 2026 21:35:41 UTC
+Date: Mon, 21 Dec 2026 05:38:12 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsoSi0ACgkQSMjV5ji9
-inyriw//QjXwYnQc5Tyy6uSrqg5uAyrAsfQJV7Ed+l0qyBP0vOGv7mqD9WH6QWLA
-gpYZD9+IkTZ2heLgYsAV2Hwx0Lp2N5+nvti9JkXiB4mBJMJckSnSZOTv5tGoyYEh
-pA72NaBloLaGsZlb+ygj048QLRpVj6ThmIIvOnrH5q5tkI/h/ZCwTELsLr7plMWA
-rAbF8ah6G924r5dC11lC92qRXizbKC0DBsRgY5QYw2RjFujQHsCaDjErHP7E7Eg5
-5BOy2bFYWE64ZGX/UPUHr3WHzapcHOfLNCKVUj+MG2UQF1FFBGCXajdqSNqVj9cF
-HbdHR4ZNDvKYYWtP37XPtJLeWCzDdgTS4qBl/H3f2/NEQP4xd/tb+HazVj6QvZr8
-taRz0/kaG+er84b01RILJqEv8/0/WtOF2OrS5i6AgWleyVQWtAOUfde2JYc7Hdqq
-v6eHgMDjZ1MYLasdnEbnfpHBX3C+WnLOr69kE6QNbWCGykZPeq+sXOcj98DaRIb4
-dh0/aMWJumFxOief1Z3ADTD9C2DmLyMxriJ1vxfYEeoDrRIHVfKoNfbyfe74JUMp
-94a6kwgeo+/nnS0sKrX8u5u63M2UHEiETvqwbeIPgzmf7Yd2Jqu5NipI18AJKCed
-dsDLiI/A7F7yyxq+CBWKsh2UeoNB7bx6jSZ/a3ClwTaJNfqqx1A=
-=HPll
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsou0QACgkQSMjV5ji9
+inxT5BAAhM1K22yblhhcoOGPzDZ6a2sjuqixMZ7MlfNG3HlJ8BDzllNd7zhWw6/V
+M/5ReIxM3R+owUauw1yuCK8JUKqWntUR9xPBBL2fAxX0tfZdXdXf94Fmb6qge3eI
+SIf86C4EBDDFPyVfOIKMT0i3t1hGnphT0PgF84hBpWqVHsR/SGrSmZdqsISCmxmC
+PsAsqwvgaBwtXqy/Oxg5puQdvfUcDZ+mnJGltZuzrncA4etmVb0mwsJo0QA4xYdv
+ByN/MsU5yYCXfiVgO/KdA+b/A8w8Bt0qiDbZGh0nbg2dEdDAN6/FJc/wFg2WDDZP
+J9Lk0YUtKKYhqMvIzfYt7nz206b9jP4xM08hIVBtWofmapg3G3Q7TnJaDjiafndk
+4/QdU0dpFJ2Y2E5u2TzVpBHL8v5jWaUXpX+uw82kY89HugmetgQ248IsJPrDpmcP
+QeLB3HehZ6zXfUfFxyC9idTVc7oLSbMMfFmS+26hFCazsfLGqEg/l5q8+xy5SFBo
+JCPshYa0D966RIshIHaV2ijId6M1Zsfs3sk2iC+w+Us5ogL76U5eJXZVHF8wX7Xr
+HgGZnvD+/rKK92nmIyNyVGWzPA1JWlMjQoIM7k3TJGEp6gknjQhPkA9nCZdtpUH7
+DEbTPYE1txi8ok1U/X5CJG8Wzg5H3xkpGDCMewQ8Dj9wkNPco8U=
+=dnCQ
 -----END PGP SIGNATURE-----
