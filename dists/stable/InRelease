@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Wed, 23 Dec 2026 05:59:24 UTC
+Date: Wed, 23 Dec 2026 13:46:26 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsrYzwACgkQSMjV5ji9
-inxhKhAAifgjxfNEVpq1AJlkcbjRT/84qR/fPKDX3nMy2ZRwUBMicygwX/7dhZv3
-bPqKXRR472EVdiU/1Bh+idJurhrDZZ08cogWcDm6+Uni8UMy6IkUudCpcl0mG62D
-JDaSjo81XA4o74d3EXqwqNa4rA62GZLXrWPNEDTw1qJTdDhOEVA76atzmE/MwlXq
-HANAhhpKE5cyChIe9OohiSK1aRaI3yT8ojabN3G0dFXM8cw1wSz21QI0/10Bsl3j
-D5QGHs0GJ5RQbtwLzi/ttxc8Je1DzXFKCOln/blaG1gsov6YojqRqkWAfxXOVfIA
-Gn3cdthIVHQ3BgXEXNXqbuP41fvgEE9dk7rXFdEAT+TX4Vdzw+cjJAylH/+6cIlc
-KyDEuqg+zj9IW75np3+bOv8+8SSj+dwZy1sHOM7NXpPRGjWhUAqHcSTZ+IyiTPO+
-dci9L033yTbY2QhjnwOAwQK/4qoWQAdKWu1Uf//03PubTMiZreNUWNkzKY7KUTY3
-jV9GgmXgYJJEv+zEG9pEfHusfGuJszb8dFgr7df+4zh9cXIIxF03Z1IN/01i7/6E
-GbXTU1KsmuCM7viwiL+YaZw3Ivb0nqZ7GicTWDLcK+P50zFcZUsfEd+WmlE5g7kB
-7o0t0M2MVzyMGvn0q/IMppIy7Kq7qPToGNHBI8E0TbdW8BScoRc=
-=gHw9
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsr0LIACgkQSMjV5ji9
+inyPOA//aLAuIuU+tM5cAAI+EbpG2Y83od156F0tcGETMKB9kKLP4tt+uAz4ndfh
+vpydn5CEChn8oKOO1U+9itj+rRS/FgcUmNKchp2hm8osWRI3ewWAOti3Ik94pSAR
+7R7h+NwN3nLOzXIv/7Jdd+i2lTPPerVNlDoeHCW6FPj28a9VV0PcU+giiZy8ouWm
+f9gtyhTgPCmCsHoftFvpIiCVM2/Gt5gi97tIgmiwG2JOrqcOcXJn42PaNIPXUYvM
+zjxd3twDDPS5eoQGJruGc2vErnyYjLyC7IdI5HcC5cBUIPJWBKpUoBux3K/XaFC6
+eRaep8A3hSQMW4guB1wOYU0Q3mlSLf1sJPJrQcpkun2Ib3fTdqEd7VrYi+c/e5eN
+4cUDzhqZL0aqc5hu9Y3mGi5Glpt9yE5QKyX7Xa6o0o/vW3JkYyzIs3koX8e8x454
+fO+R8aUUy3PWibhZOxC5aoZ68wBIPezSF8T8/xwtb7V2Hgut59DMDlomx2WiDZWH
+0jvwneBqL0RmRyAAe1P4awcss30KmL5Ry8CiJY5IZrZvAmhInx9Q2qfqjeZtm8/a
+pRJdrG0VNnHYEIKrdxHriePBcMSWu9H3HHTMQx2w3wobaDQdjrSIhU/Kt0I1Ka1P
+YJpuqyO0aPgBUKhUmZm10TDGUHC9YsfgHmzDcPHIviwlD820OvY=
+=9xMe
 -----END PGP SIGNATURE-----
