@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 24 Dec 2026 06:01:24 UTC
+Date: Thu, 24 Dec 2026 13:50:57 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsstTUACgkQSMjV5ji9
-inzPkg//QpYRJh5//PqCtekXPhqW0yKbk/U4RVIg4+bG+WDcuHrK67NPW5r6ZcB/
-sZ7K5M/qefwVZ5TgSsTKjBRIIzyEYs/PX7uN48TdNnifHd678xjNDA6yodHrASBJ
-ZV8uP0z/e7kcmwV6WfIeSdvJ7PGjuGm1hSnPioPvxhQhoqdQDd495K2wDiBuAgUQ
-1IELnbI8rBQp9UK8cmZwDpCAlpo9Wp6jqJrVZlMVaCFrkY1UXc27ZQp61bSJladX
-U2xmVWW6UXh1eqtaQO7wME26ToHdRidldMD+6Uk28gXmFjy3xBKbkqS5j0Nn65e3
-0roeF9FnP61mBvuuLbvgWK6ejPt4p6BqwWCkYTI7U3GUDu5eEYKpT/BL3HtxJGma
-eUxJj1O+Q9OlhmW1riddWUuS1l14YJO4H3R3UAn2ZQoDmLIsgEtzMrapVHrQDLG0
-vNraXjvsdBzVqOetEeWjxTlOWhR2Oge7+e42CNN8bZc6bj8Fb/qVjUzfFWMyHcsa
-2GxrL5Lrr3Wnfz51SFlrHu4LvKYe3huKinAj3nOONuXYQQoW20RthueH65sqQYm3
-DKsXyRCegKQUJcLqd0dmoAVoy6TpJ8ZsILv0TEkeA9ui0aoljuzIRs5phd+0p4WZ
-NYMgwQ3U/ZEI/UUAATEZeNAdlI65fzm5gbH9IVYAFhQjXXFuXk8=
-=7UmJ
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmstI0EACgkQSMjV5ji9
+inyhbRAAxo+sp/99iEq/eZqayOHJPfGPJp053xAhLnA4wXeLO0CXKBukXq+iSrAH
+dIv0wqi6h4/XvIXa6gJ2GsBNfuGe+h4ScbkzmCL+kJudvN7OH6OaZz2ljaaQ9JIg
+0EOWpuxrg0Jen5ZXKM8soa89MkTr500p6kDhw2DqvcJt9YQ6Bh+wiGN7+XpwMMxz
+ok/yKS9MJB5o4R690bGDKH8jCE6E48qZZcpuSnIrOhV80TzYudkxovCkrc2chP8e
+zLWvsunn/6+3z1w8vN44tN1X59eLNucREkFHVNOOKow5dsiuwNPsDroVz4gaPjer
+4MkH7AKYNCTze0t1Zmwhu3DwYCpP0egme211iBwQ1TqYRta/0QA217yMAKjLRCab
+zlWysjs7jp7yJaGMUjWKGDXeu/xtIcyKtecCxODFpVomiuReOzQynfWA8lH64nwd
+Vbe4pwghcNu/Ri0RTSAeN1j33Bhz0S82DEFiv7pmzlJqTxJak4OPmzIlRbPZ8iiu
+6S1nORR/OzpLdeccdzt92FQazNnL2K7PZl6jFGHLi+YmmoJipSfs8zYtsyhC8Tgp
+1HzQeU2t4192Oj471ic9BSNM9p7jdaHGoIwx74NiqeofjsDRTjkOvrfmZVGb/00T
+qaKuw+o84g/3pz55uSXZvuaCQeuZpJn8vrg/dc4UZhwqZAqpuW8=
+=5GAT
 -----END PGP SIGNATURE-----
