@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 24 Dec 2026 13:50:57 UTC
+Date: Thu, 24 Dec 2026 22:52:33 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmstI0EACgkQSMjV5ji9
-inyhbRAAxo+sp/99iEq/eZqayOHJPfGPJp053xAhLnA4wXeLO0CXKBukXq+iSrAH
-dIv0wqi6h4/XvIXa6gJ2GsBNfuGe+h4ScbkzmCL+kJudvN7OH6OaZz2ljaaQ9JIg
-0EOWpuxrg0Jen5ZXKM8soa89MkTr500p6kDhw2DqvcJt9YQ6Bh+wiGN7+XpwMMxz
-ok/yKS9MJB5o4R690bGDKH8jCE6E48qZZcpuSnIrOhV80TzYudkxovCkrc2chP8e
-zLWvsunn/6+3z1w8vN44tN1X59eLNucREkFHVNOOKow5dsiuwNPsDroVz4gaPjer
-4MkH7AKYNCTze0t1Zmwhu3DwYCpP0egme211iBwQ1TqYRta/0QA217yMAKjLRCab
-zlWysjs7jp7yJaGMUjWKGDXeu/xtIcyKtecCxODFpVomiuReOzQynfWA8lH64nwd
-Vbe4pwghcNu/Ri0RTSAeN1j33Bhz0S82DEFiv7pmzlJqTxJak4OPmzIlRbPZ8iiu
-6S1nORR/OzpLdeccdzt92FQazNnL2K7PZl6jFGHLi+YmmoJipSfs8zYtsyhC8Tgp
-1HzQeU2t4192Oj471ic9BSNM9p7jdaHGoIwx74NiqeofjsDRTjkOvrfmZVGb/00T
-qaKuw+o84g/3pz55uSXZvuaCQeuZpJn8vrg/dc4UZhwqZAqpuW8=
-=5GAT
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmstojEACgkQSMjV5ji9
+inz7Ug/+IAhazeONTk4Q9k9IT+3Zx2N+BypLtL+NWDMadkxtGw7GPlCJnXJYRsqJ
+R3qJxGlZWkwYmr1j/vofEqwK3s+6tWUBm+3bBOtXp80O0JiLcv7e9GGwlnUB8TBC
+xJjE8oQOSXdwjuJp8m2LTQxP+5B4O5Hd4LNIBmqGq4JuydMV/OhWvWCQ3H6nW3g4
+pOPav0eS+L5OXTpBvjx77V5oYrtu6nzzyGOh9EEWnVVcBnIfJCuWuypTKfQjYjsK
+Mlhren8vvykoKR1M7J9c7aLNTLhAjYBJ5xlTm8fxZJETL2/uGfR2o1lzuiea6khH
+Qh9YtpN9wA8w5rwZmFGzsSe1PJsracGb3rLkviYCA1LoFS+7uJvTPoEOj85wTKuS
+cZG/ZuT1jf2pvKFP389s/QbmLbIsTYo/+kn3sSoOZ3jtCiZxgfokzONueRZW0ALY
+V7SbiWXRu+E3HUV7iLS6rwGpvli6mILoVi/hnrezIUO69pAu5wHIoANtEu7Ics/v
+6lFXZhKYB2QQ7MvFH4/KalRzUUlLWoPuWQOR716z2ZOusw+4HKmr/82jojlFcuRC
+1mg5H+qCcaapy/uRjOfGb33Z0Xg5jwmA72EOxiVkssF/dKx+f8Zb8o853KZcsltc
+QyE6FDKSUv7/h+l5Xt6jFmPGy84+g2wiOrfhoHca0ThFslp0z/U=
+=Eqw5
 -----END PGP SIGNATURE-----
