@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Fri, 25 Dec 2026 13:44:49 UTC
+Date: Fri, 25 Dec 2026 22:53:24 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsuc1EACgkQSMjV5ji9
-inzRMRAAw52cBF5S98RBy/EGrbhYHD4YqT1BDWbiWU6BaYbaU4T6v+3QFfESw2HR
-/wjSqCiUP+ZhaI4GDhUyNLDPGEJVmE0V2E8GFzAepAsymB5FWo3EuU3HFC7s/T15
-6FPMX3ZXdDP4rmKLTjnCR9g3Xtniz+FZkAmqD+TB42zN87OmVe8Ripx0rc0znzjK
-mn6A5cq30g/yhGmwNmJVFpfK+h5umnjFcBxABXHOpMUa0t+mLi8gEaKl6oexOcId
-0EAWzMZltH/U5zKAi5dYL+tUSMw8QoNuUwnnEaey1EUaMPeP3GGeFwyb/nrQwmeC
-TL8/G3GGHGfBgGcvy35qPB7XJLbhgKQXfWpl8Zf5cXjdpN8geJRMArJH3BbtJTd2
-rsXn4MqM1e3OAE4oDHG2vNMHqvbYvpdbew7ZptnBTddPfS7kmxR0+T2eeIJMPeWu
-HpSQiX5gfSuPHcQ+NQlri43ggnA6etxRIjhh+/5MpV2cXO+Ykp0fwkW6evD6eH8O
-b+84tmlq/DLzL2G2bl6tlidCGmOH0vpbDHij/A6M1SeSSTEBPso/6SDqk2uH1pDA
-tt1uYyazy950oknJab+UdOVZMZEBpH+Cy+8Ybs11Mvhggoha5iHhxpLOqB2S73+v
-D2VZJ9kjLS0jy79uikMvTTKT6xXS2cM7s5C1iweW6i8axSEByUI=
-=E+0q
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsu8+QACgkQSMjV5ji9
+inynWw//bXd19UBN94upafrRR+m2Goi5qj5QgNJjQVDowdwpbjC0aw8Z3j1UE3HS
+sRS1PreF0h479oeZ/Jw2Dp0GfCY5qdwGo0/qsvc4x4kmz4sHwCUwXf6KF65q8/Io
+rP6JyaAKn+KOWu1kJsC4trx+x1zWyh61+nUkPQlH/PpkwT0k8YLUebbnby/IQX2q
+R9eMN+NaFz0zagCgrvCQ5vdDUVG23hNKGf2FOnWNKxj2Z4zDR66vvelriRmK0Rr+
+jbsmpYyyIr4VDqJcwuXDjtMACg6VbS02Kk3JD58dnplCdgW8ZjmX5cZl6ozdVECT
+6AoZoYuTIslPGahWCMhBkWEjFz7SBhAZ9rJhGA0Q6O614tfLEjAFAMkJqj1YORCj
+jpYeSvdBUqHAgm09qbkP5KYwRtSIdDfM21/AsEvJzkvr3LnpXSUdP2JIwLFssEcM
+feE0bVU8R/uDXQpvgTscUCp/qKJfv+TjgG7wBZ37tBcm2mh+gC+F/U27VOLXWoDb
+VnGs/Po0I2Tlc7m13X+jDeTg5v4SsyJ9lG8e3JppNxsZXPnk86j3sVWOAK056Cmu
+JEjQKre9R4B/fqyJrJxbEhoK9E0Yd8tzVOb1JvFOyU70BafHVIkQLyAu3gWYrU9Y
+WOiBagzWuBDYIgAzbKXByEKcEMzpbAvRfsEcBt8oBG9252rUYXw=
+=/Db1
 -----END PGP SIGNATURE-----
