@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 26 Dec 2026 12:59:55 UTC
+Date: Sat, 26 Dec 2026 21:48:50 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsvuksACgkQSMjV5ji9
-inzFhw//dHB2Dh7TTRNFfXE9A5BEueB5bmGImfIUT+WMhZc3LDQzj7XayO+fO1dP
-Kz7qzdCN0nxEy8ARgLdFR6ZDZRqWTHtEwyLonap3e5LJ5yYo1BzqvbCIgB6oSH2Z
-YN3vKzy2ndwjjw0O8vIqsYw1XVrwZe2vh6+GY64zF0rV8BzfOxFqOMntQe3ZCCKB
-Z5Ktvqy54d5/cb6alE7PegkbJ/6pj+BKsQpsywlQCh3Xoo+MCzIE2Y9h1/GfIVSA
-PkK4t4kcNlKNTjxoT2XcW/O+iUTmqTISmdE1oPIBdoUUisdKjQHYHxC85OjanFRD
-sHJdC+L+/uAtXCRCmiznHh1TV/jUTGNxlVOu/HDks5cJFrnI0ASfYrqD0N+6H5ob
-X+H7+HoDcqI8rODfLg09kTFmCb/cXy+YFqhGyGfoapbS8Gmshw2Rvd7bWu/Vj4lE
-dtlORm8CQf62QfZE73VhP1j7WsxeIlTTXb//6/ckes/KmlMUSEZrYLD3g/zfXF4H
-GXUKPBZUAvYXlTMrum5utWkcReGSsSK5L2sP8+w0RjpUVkhuh+8WL2vmhN5TtdGN
-L4gu+xoaI7w2Pjuy8GO+GTOjI1B08HMrdTwj1ZU5/tEE7TdqfWr46h0eEF41toFf
-T0ObHXfTY91sbJIwR0tI+JcfXzf3KuKMEAjT9egxq1XYakePcVA=
-=ElOG
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmswNkIACgkQSMjV5ji9
+inzvXg/8C9I1EV04uFHjEcRiBzE8izO4y1kie6qsVb+RE5B4rwjEmzhIU7nSjtF0
+TVfY+Q+VHMy/prZtg/CUYcnp96bf9MXQg3YE3SzpSKWiN6Rd/cYffqbDIwhLNpl5
+Sj/2iXCI1lIjcbRs2Lnnl1iD9i//9N8xXmxacFnw367KfyWr/UVnY9RLKPPFVzPG
+Bd6aEDDnOigNrs2YreLTyYfN9a9lCOL1RmJRV+ZTYTsm0jC+KSZ9dm+OaraIiWbf
+gQLwf4WmdEdxf61G4cug40AeJv/JDS+DOkJzLRuNKtntO8uWmb+LGJhEgMKSe2ZO
+nmNmTuM0xdV/F8kd7sJpdfVd4km9ueMGX3DrQ2SJDW8+aJxNLqfLifM36h7eypiU
+3FA5bWCA5H3lnxronz+qWkU9OHZkhCPry5d+Drhu+qRomCVgl55H6aozr3W40BqU
+WkH7JiNspXCC0U3nGX9pXR07bSJ+KqQENNLaAfPQ6x2S3RZ9gaTObXY41MUEWfr6
+o2l8KGjhASTZJG92Fej0+sn1w3ME87Q9fCal8MTtOFaeGkdpWLeOfJH2eCDkJ3oI
+fMBvskhR3bcWVA54zMBQAy8YaVefvm2zmWX3EW1sNAMQP2tPsv4JLiLrrIZI3Qtn
++AEwcg+e3fipJGqSZY84Hm1s2AW/fzMIVxdBi4r8LT6g3DcaLk4=
+=5OAh
 -----END PGP SIGNATURE-----
