@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Fri, 25 Dec 2026 22:53:24 UTC
+Date: Sat, 26 Dec 2026 05:51:21 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsu8+QACgkQSMjV5ji9
-inynWw//bXd19UBN94upafrRR+m2Goi5qj5QgNJjQVDowdwpbjC0aw8Z3j1UE3HS
-sRS1PreF0h479oeZ/Jw2Dp0GfCY5qdwGo0/qsvc4x4kmz4sHwCUwXf6KF65q8/Io
-rP6JyaAKn+KOWu1kJsC4trx+x1zWyh61+nUkPQlH/PpkwT0k8YLUebbnby/IQX2q
-R9eMN+NaFz0zagCgrvCQ5vdDUVG23hNKGf2FOnWNKxj2Z4zDR66vvelriRmK0Rr+
-jbsmpYyyIr4VDqJcwuXDjtMACg6VbS02Kk3JD58dnplCdgW8ZjmX5cZl6ozdVECT
-6AoZoYuTIslPGahWCMhBkWEjFz7SBhAZ9rJhGA0Q6O614tfLEjAFAMkJqj1YORCj
-jpYeSvdBUqHAgm09qbkP5KYwRtSIdDfM21/AsEvJzkvr3LnpXSUdP2JIwLFssEcM
-feE0bVU8R/uDXQpvgTscUCp/qKJfv+TjgG7wBZ37tBcm2mh+gC+F/U27VOLXWoDb
-VnGs/Po0I2Tlc7m13X+jDeTg5v4SsyJ9lG8e3JppNxsZXPnk86j3sVWOAK056Cmu
-JEjQKre9R4B/fqyJrJxbEhoK9E0Yd8tzVOb1JvFOyU70BafHVIkQLyAu3gWYrU9Y
-WOiBagzWuBDYIgAzbKXByEKcEMzpbAvRfsEcBt8oBG9252rUYXw=
-=/Db1
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsvVdoACgkQSMjV5ji9
+inxG3w//cHUGyOXfREaok3FlOxqB5HOsukYIIhmXNKtQuu/rP7/snwevjqW67g5S
+9y8Cybss06mbT10fbtdWE+rXeHVH9sZOyPUJeTEI2qgZplnq1n0ie/Hwn0i4Ud1i
+H9e65RH4orcqcq0OSaxr9ax3vzNloeIqaljrtQiPJL+Ywvs9BsQeHDvx/ogl9odE
+tNHvWNLdZRXVpDvB8Oula7NCpEoV26vd6nm9Fb6wnl7QnmhB/SsAo4ad8spreeVq
+PTXwIxLRPtmiUPg5hjfCToFngiTgVtaX3SBllPLqqXjHlP/IFdnQEtKVTHlW5sJP
+n4ShNvHo4nEjq/WI1pL3wDjTRwKl4UQS3WzyLh+4Lmn4LrSD4sD3+0xafnus934j
+j8S00WhQvy73xYDVHpTqTsvDUPzAqLW7N88oUfue/ncn8PoulQqQRTMOrKsM0wbn
+B/xvbpgCl+ELcsV8SxME7RRcE+27wi3/h3nfqLHq/9KMeMwflAhHFZeF4APVB/dp
+orU9qigWgJJfgStAFiHDiexhr36nrU4jCQ2Hd3xOWcdqgyQbwjOi0L7eZif0hdiS
+5h+ZzAl9hBXiSge9azH6TSs+NgOYnIk+JaRGUYKMQflhNZkadEy1aicvB1+qITXB
+ug5NLld5SyjFXImJB3GjlVPvvZxR0G76hpbhlM4GzexjnPbZiDk=
+=564/
 -----END PGP SIGNATURE-----
