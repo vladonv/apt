@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sat, 26 Dec 2026 05:51:21 UTC
+Date: Sat, 26 Dec 2026 12:59:55 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsvVdoACgkQSMjV5ji9
-inxG3w//cHUGyOXfREaok3FlOxqB5HOsukYIIhmXNKtQuu/rP7/snwevjqW67g5S
-9y8Cybss06mbT10fbtdWE+rXeHVH9sZOyPUJeTEI2qgZplnq1n0ie/Hwn0i4Ud1i
-H9e65RH4orcqcq0OSaxr9ax3vzNloeIqaljrtQiPJL+Ywvs9BsQeHDvx/ogl9odE
-tNHvWNLdZRXVpDvB8Oula7NCpEoV26vd6nm9Fb6wnl7QnmhB/SsAo4ad8spreeVq
-PTXwIxLRPtmiUPg5hjfCToFngiTgVtaX3SBllPLqqXjHlP/IFdnQEtKVTHlW5sJP
-n4ShNvHo4nEjq/WI1pL3wDjTRwKl4UQS3WzyLh+4Lmn4LrSD4sD3+0xafnus934j
-j8S00WhQvy73xYDVHpTqTsvDUPzAqLW7N88oUfue/ncn8PoulQqQRTMOrKsM0wbn
-B/xvbpgCl+ELcsV8SxME7RRcE+27wi3/h3nfqLHq/9KMeMwflAhHFZeF4APVB/dp
-orU9qigWgJJfgStAFiHDiexhr36nrU4jCQ2Hd3xOWcdqgyQbwjOi0L7eZif0hdiS
-5h+ZzAl9hBXiSge9azH6TSs+NgOYnIk+JaRGUYKMQflhNZkadEy1aicvB1+qITXB
-ug5NLld5SyjFXImJB3GjlVPvvZxR0G76hpbhlM4GzexjnPbZiDk=
-=564/
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsvuksACgkQSMjV5ji9
+inzFhw//dHB2Dh7TTRNFfXE9A5BEueB5bmGImfIUT+WMhZc3LDQzj7XayO+fO1dP
+Kz7qzdCN0nxEy8ARgLdFR6ZDZRqWTHtEwyLonap3e5LJ5yYo1BzqvbCIgB6oSH2Z
+YN3vKzy2ndwjjw0O8vIqsYw1XVrwZe2vh6+GY64zF0rV8BzfOxFqOMntQe3ZCCKB
+Z5Ktvqy54d5/cb6alE7PegkbJ/6pj+BKsQpsywlQCh3Xoo+MCzIE2Y9h1/GfIVSA
+PkK4t4kcNlKNTjxoT2XcW/O+iUTmqTISmdE1oPIBdoUUisdKjQHYHxC85OjanFRD
+sHJdC+L+/uAtXCRCmiznHh1TV/jUTGNxlVOu/HDks5cJFrnI0ASfYrqD0N+6H5ob
+X+H7+HoDcqI8rODfLg09kTFmCb/cXy+YFqhGyGfoapbS8Gmshw2Rvd7bWu/Vj4lE
+dtlORm8CQf62QfZE73VhP1j7WsxeIlTTXb//6/ckes/KmlMUSEZrYLD3g/zfXF4H
+GXUKPBZUAvYXlTMrum5utWkcReGSsSK5L2sP8+w0RjpUVkhuh+8WL2vmhN5TtdGN
+L4gu+xoaI7w2Pjuy8GO+GTOjI1B08HMrdTwj1ZU5/tEE7TdqfWr46h0eEF41toFf
+T0ObHXfTY91sbJIwR0tI+JcfXzf3KuKMEAjT9egxq1XYakePcVA=
+=ElOG
 -----END PGP SIGNATURE-----
