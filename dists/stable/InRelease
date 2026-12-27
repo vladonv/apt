@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Sun, 27 Dec 2026 05:42:57 UTC
+Date: Sun, 27 Dec 2026 13:14:23 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmswpWEACgkQSMjV5ji9
-inxnPRAAo0OjM7KmYJNrw3Cpwb50ztTDUT58obGlo5IU6N5R/9li/ONAALnxXdp7
-LjfNN3SReCFw0dNwFK3etC/SnaoR2vJKN71RuLC19Tys/4mCcDfoQXe9htHfrepk
-fVHK1kDX9ZbpkOzO+ekVUF1obL5Mu3por2kx+1nQUEM3d0fxgmYFeBwTfq93Vywl
-KolqXKQn3rDhKHbW7KEcA9T2Yc+QgcXSc4lobFtbcZ53Y6LeRF3x5NficAl9mGsI
-6orC7sPtH98rAdBfZ8mXadagkf5CvEtF+yJsM4lGhkjPDIqu8PStIRfXOD5L8aL+
-1BRKAd5qp2nSFZ1rw+nK20eeffm7GOTYw79z5Dwf1I0Z+hBI53b9bnxMk6GNAs8C
-GVo8c5tstnvJ6lCm602CstncgEtq4wJzy55Jm1Z7o8Ef2U/dD5d3tFRhnPp67KQN
-9mm4UirlxI1cas695axfa764KObEfBKXR9erJYs4ibd1L3hr/NRBDUx0dAg0hjr8
-Uw6mbTeZv5ICO12YRIMHUU84UgnSEtaIS+aJrOT5SpPwyp5U3sXL1SAgxZMPBdB9
-3B0fFv3a09Oh7iSgBmv9n+mh4Uz98WiHE2n+pITc13dCpCaBhYWHiNku0lNhXHL0
-aQa28aB+9EsVtBsSZkknfL6BOdZZD/IKD6yd6n3lbWonNGr5zo4=
-=3jrx
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmsxDy8ACgkQSMjV5ji9
+inw4WA/9GYSEJfgLEc0bW01Yo2Gm2pcbxxQ05YbIi4VJKbrKmT1SYnm7c9JFxgcB
+DdrglMIjGD+LKE/FzucbEeHsnGiX9xURaWEx1AeGBBJjJGC+wFJDgkbDn3BO2A/l
+WBKTu2HyjzjILeQea/c6HFvYPr69UMJaPGnWOCuMrcUVIKal43R3rRrFfpwZnPvl
+ldIrq9ZkMqWKG4Yd42zGQBtKoSqbjwD2pW1356Z009eCCi21bA+vZEn2hIJrSgAE
+X/xHVqPzIfBnbOlt+iqf7ZFM2LXaxuND5O8JNQbuM1DXX+DyXMdY5mjgaSN4KDTb
+IU+C8Ash70GvlSyrf/POHhfnnD9whMDhrrvyZfcQLBWQKhMY8uGc3Pf0DpnxmkLA
+4PecsddYq9Dzb1bb4rtgarpeuElBBA+F3po7Yh9B9r0xL5pOavwX+nLohLWT4KqH
+NsIWzWUl6A7HJTU+ezQVrHTux0NL20RELswY44zqn8eHsRs6UCCPj5m4MBC6IDd4
+RjsMjmq7PLvfHQ1ftMboYik/hM69j8h1ZVCRTJMv7edAq/LdeQm3k7lo5tvAEgbL
+XGtKbO+B8gdX8WSDOgu6ttvNMUwXQXRrA15vwkHDoRlFxuAlJtjbOcpCyFCub80H
+Mlu7L6+QhLnUqkDNYsGDLD7yAcgC4EXjXyPxLbmZeZ2oP6qbavU=
+=JEil
 -----END PGP SIGNATURE-----
