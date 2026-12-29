@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Tue, 29 Dec 2026 07:04:16 UTC
+Date: Tue, 29 Dec 2026 19:57:02 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAmszW3AACgkQSMjV5ji9
-inwxqA//bZ+jUboi4z2IaXvcRjbUBJbkstysEXTHB5kS5vNPD9PiMG8f91Ui35wF
-AFiQPJqAkyGyfDf7bbuWvGvLSYPMfzKjAo/+2nrR9nadq+ptrzMeetmtJUwhxqjI
-mfRcNJfpAIPKCF3AIbnNPoxphPIJcUg/vWYGvdkhbc248KhJwwhN/GctmnxwVudU
-pCjLkYJMOLdMV8lx1nD1E70DkGnFSKfZD7cJlGUZlatxrpUstnAZ6EaKAddPzYIn
-6CVetYRkKtR7kv18xslr+mYv/qqF+dzT2ZiGgKxRneHormUkshkNrXspmPC2UG7D
-KW0mn24pgu1U+5Klw37u0DxXafutHRK3h8JkWkhPSvC10DdDUY0r3t2YIBbFNBuS
-y/CL3/0PgbK/g19Dr1z+VOu6vks6dNPhUxF6Uu4KghG2tqJ3t7G1OyYm4IbsJqye
-BuyX4R573dtx4yFRswtFOwhZA+fi8C+kML62MdnL0EGFOZB1O46rf2HXfBxfho8l
-ig/VVkCJLoZe2s1OYmj5FnCjiMm0ia3DhZzRItBlkXRKAjHEkQ6B0fmX6NOnAy3S
-y8D3a4DM2rDIqpXWnSthNi5ZXII+KPhCv8HJru7G8mh/v9j+r8KFHbE/GmoDREu6
-6A3erkw50vkfdzmbompWDnB2kX5DMYbnkC9/ZNxTdszYvCmRbFM=
-=bQiO
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms0EI4ACgkQSMjV5ji9
+inwang/9F6tUjT4Uef0V8aE8IJW7AQocb0+CaY9oQuDKnwky44agQ2FbAOSEAKnE
+sOrh8vBgXkBko1JOIMH3uvokyfM11swJl8HwZi5c5S34mhNUK1sXaME1WOxDGLI2
+sS1uwjRJclmSUL3eZLF7I8vz1Zi7T4XyFYvnGfK5r7cF6oLqYbdreXw88+lKmxnu
+nNTeNrDqiasrH7MsaSi9zbRbpe8uQXnPBZK8a/mIdDDZZCtmE5LF1Jxkybp0mnBS
+qjIIaou1iPAGSyJipX6pdGWcdPNhkFlqO+W5w817FPxbkHBlDkgpdtXdXFzlnlIG
+8t09JIeqFtjNKbVwvLpi3xq2cw9U8vXzHd3ZOjdczphFuQTAipR0wkpTzuASmpJ/
+J37ZuQvRycM4WcoCtejR7HTQWQAsEDiuV/Z3TC9L8U/Ei3txdx3HnoxAPo9H9J7b
+igvIAHhVTi2lsOsivKhAW6RoignE0hTIHqMvRIxsZs6lFokUDOmM11TFsg6IFlRU
+D5aKo3L22WgGSIsMrxn1oCC6+6vUAWoywcOWywJC1rlBNbbuogMt6LLVVFOO43Tx
+HLHI1QvUyHy8FeEZ0qoXf7tpXKLHy22zv5QdywoKEfVan7NDT0+ii97TsAvu7PqR
+can+vz2goC12VHQFYVDVGQw2RY+I74kX13QDBXOMkomVNbKhZ+w=
+=p4LE
 -----END PGP SIGNATURE-----
