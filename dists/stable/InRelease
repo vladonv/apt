@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Tue, 29 Dec 2026 19:57:02 UTC
+Date: Wed, 30 Dec 2026 06:22:10 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms0EI4ACgkQSMjV5ji9
-inwang/9F6tUjT4Uef0V8aE8IJW7AQocb0+CaY9oQuDKnwky44agQ2FbAOSEAKnE
-sOrh8vBgXkBko1JOIMH3uvokyfM11swJl8HwZi5c5S34mhNUK1sXaME1WOxDGLI2
-sS1uwjRJclmSUL3eZLF7I8vz1Zi7T4XyFYvnGfK5r7cF6oLqYbdreXw88+lKmxnu
-nNTeNrDqiasrH7MsaSi9zbRbpe8uQXnPBZK8a/mIdDDZZCtmE5LF1Jxkybp0mnBS
-qjIIaou1iPAGSyJipX6pdGWcdPNhkFlqO+W5w817FPxbkHBlDkgpdtXdXFzlnlIG
-8t09JIeqFtjNKbVwvLpi3xq2cw9U8vXzHd3ZOjdczphFuQTAipR0wkpTzuASmpJ/
-J37ZuQvRycM4WcoCtejR7HTQWQAsEDiuV/Z3TC9L8U/Ei3txdx3HnoxAPo9H9J7b
-igvIAHhVTi2lsOsivKhAW6RoignE0hTIHqMvRIxsZs6lFokUDOmM11TFsg6IFlRU
-D5aKo3L22WgGSIsMrxn1oCC6+6vUAWoywcOWywJC1rlBNbbuogMt6LLVVFOO43Tx
-HLHI1QvUyHy8FeEZ0qoXf7tpXKLHy22zv5QdywoKEfVan7NDT0+ii97TsAvu7PqR
-can+vz2goC12VHQFYVDVGQw2RY+I74kX13QDBXOMkomVNbKhZ+w=
-=p4LE
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms0oxIACgkQSMjV5ji9
+inxZNw//TdvRxSNwD0u0tWYxxc+eRuaG9pvVh1OVmWChGlfVsMJZogWEdxcWaQua
+NNI92BvvpJxWGRl4ssey0TXTXfLM/WOh+eCaGy93n6l8ESdt3kzXJ48KSAfqBAlu
+OghQDD3lADq7cpnivfLnnn8frjKO31P2vO402RsFsZcrQ3YTh70TketkI8lo3A/Y
+L3GpQnejgG4G/+7esnwqDY2/LAg0Pv5RnGMtwRcQ6e3T4tz0AC0EKVijd2gqP3Cp
+gvKZl3QQCEBcozzVaRqkroy6m47fwaCe1YkA/cxMTzYqN1Hb+p0+X1ZDSD8Oi3r5
+ZVV7wjSo1ENR4IRI/5drMjm0pT2Z3OwxG1KKSbAscyUfFTnhMsI4B2tEFrKdK8Is
+r/b1ozfYqAM509Kf5UvJIgWEycutUrrV2++upYgt6NNW1qwosOAzacy4O77ovbhu
+sLsObkxhcsjQ0464jcyMFqDAIotCDSm0kILqKm1g/C7rBbjNIKZG6ZLA5tvLDIkb
+UPwN0MbfpNgoSbOxjxs5Vr2yo2u1pcg9sKalt205r6GJOBICWSTx9mIrpnynCJB5
+5pPou7ptFH6bbyYPaDcpCNftMj6RXTenCZJNROLTBww6AyedIBDO8+pUL1eWeE5o
+yWny64E5O6MN+jjo5bArK7bLsm7/AgFncf9XaGmNe9bn7icF+yk=
+=rGRj
 -----END PGP SIGNATURE-----
