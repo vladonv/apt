@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Thu, 31 Dec 2026 06:18:35 UTC
+Date: Thu, 31 Dec 2026 19:49:45 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms187sACgkQSMjV5ji9
-inyQYg//WEJ0c3InIH167ZGCCskHkYRaEpDt3nN+YRaGG8ikzjoQ0YzuE3NBAcxy
-BAmchyeW0akBQFiQ/koDVKOK9REYaEQ98JL5ohOdVSp0i6qoyjaAxt3VmEcW72iP
-OTFXSmuwHa63YwsOcs4BJ22/eO5RthaA3x99DTF+Tu30qaPrVMMUtnRwSLWJiWub
-RhDphVxzhz6yz+nVLWROBH8S1Mt9grVdxXcgsdzzy8pN/hdhDprmzOtwnWCHctpD
-9ubAcca+X7CruuU0DkPG1UaVBgN2sr4GFdquAf81lYJMSQT5kMFobzcLZKZfx7j8
-+I/OhYrB4gKzIaM9LWPZotXA2QMx+6XtxtYCf5z6mNuI23lYmlFnV28dIBSGhVU1
-TV2x0hd12cMNbOVimS0Xy4TFYbYNpzRFA+ss1hwnC80le8B+lGwBUy3BAPLKL6pN
-J6g0cfaDe0Y78R6rW0xKiujL9ldKdDuO24N3IxtexAhSJkQc049NlC7JsrlyEIX2
-bwRGHv9Jph1Rxqxj6ibp1GzzYp9CkmYK2Ft2VL47NbGkf+s+9UavmX5rtFxvrdve
-NdVmipOrbdZVMEplrzrTFRQlwYJNGNM2bWd1OwYaTHUBCv4eamhjjybDv8CtYx55
-p13NDcm4sWk7gTUa7z9PgzYYdFY6+e6fUyGEm4UJWbQEacsKONU=
-=pepZ
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms2sdkACgkQSMjV5ji9
+inzSfhAAg/ZcRyGkzLZOiDrpfnAmFT/eWmohKWp4mAR1jHKlw23cQ6pu4dujo9xH
+NbIyum3fWbC5PCI6SeN9hZBM3GTtV+bb1wgh80pgn7p8coOSjhAXe1eFVIPkLO7k
+hH3799LiXDptJxM7gjjQvGm/eqaxeaBZca+1b1dngEcJEQz7Nin6p1WnQ1MzoYKX
+UJtHeRqIQLYUld80mQawh9bi0N3m8bXLIJVbxkOiFA5Xn71c2554EU1koo40NCeF
+UpdegMsJ8ZUfEyWm+P6lUUCWlLLHgyiV0PnDi0Q3Z9NuC+DrO3DKPA7rMYRMF7hF
+JxlKiQvfS/iBgjX/XcnrMcA5gAG4JcdBhcUOS/vp0bp5SNs5fHmfpDOoqz4BnRHe
+/YrUP/bLLzH996y9m9K7EkO+uqb+zyqRqISNFwQ94Ms8hApoI3ohiWKOfrXJuT1b
+Eca7v8a2l+JbLamX243P/R+Ea/3jU5FfGcDx5KY+/vhptc0xu47fo3B1DqLSTHdE
+n4qyBu9AZ4P1kibVMGVWUAJXelaRhSt2qV9NBb5NBRWZc+w/SD0x14Ki+3pPUKgP
+BEtN7Gv/qhUmC9G7TfmuqbAu36b2HSaSNm9Z4x01o9pQXqEuCiIqt6CzaOzI0Dqd
+iDcTIYjwtP1ms7tslxmV/1YQd/2DRdaD4CPmCa8Kwzefe6c4gKs=
+=DbVs
 -----END PGP SIGNATURE-----
