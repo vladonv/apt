@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: stable
 Codename: stable
-Date: Wed, 30 Dec 2026 19:30:55 UTC
+Date: Thu, 31 Dec 2026 06:18:35 UTC
 Architectures: amd64
 Components: main
 Description: [Legacy, kept for back-compat - use bookworm or trixie instead] APT repository for MonAst (monast-daemon, monast-web) and its patched starpy dependency (python3-starpy)
@@ -23,17 +23,17 @@ SHA256:
  d4b10252d68b4615308ea96e4d7e676620fa1b2327fc264a3a5614a3786e2305 280 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms1W+8ACgkQSMjV5ji9
-inwEQQ/+KtUMXUEMqWn/23f8Rb9JKNJKTw0CNF7co23q8RxSEW54wIw4hCE021cA
-h9WZhklT4V8J7fWAf4rL8KvoUvipRaFgJO4tgc1UjHs58kUQGrQp6dlmn1jGliPE
-nn4wsmGYxLpsciV/4hPVqwRV2Bnzhul85SPzVp0c0sViIHkOwy0JRsISck2+2y6R
-2FHDskmMZTwBBIBADx7Y8P2b6m9KbuDVjhRyoTjo750BlLjbrIHWfZqjL6p7/7JM
-t/6KiA4p9NLDwoZgNBvIb8kF7HNza0TqdBKDSyiR9rl52QGL1CMwjmRLbgobrMai
-06cXcIVnAedZlwJaj/WiQW6ce6bmUY45WG5GF0AZ48Y03lvMs/Ut5cEOSzaCPlK7
-yIBfzYtbJ3lSbNmunf3tAHYWV+9ZbUPw7L63WBZ7GcZWZ88a+qeKff4xzLqiB6cK
-9yVxHckWIeppUyYP0pMLpOqIAdII6fVHxj2B/m7m4UX9rb3gY2JpAwoDTdAgd0DD
-IlXPvtnQ6LtZQpRpED6FfSmhxCjYeA/NC5IgMcTewXNVhwYc81+hdmEEyzl3lXJA
-X3VpGDCDQVdmBnD23js1lnAFAtIxWD2c557yqzAVoAABougPJVxgWmNLFDfxllAd
-OogTUHigDFiWXlDR6pp6SDoi4AoAne0lcN4U1MVodrtLNKC6YpE=
-=NKpO
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms187sACgkQSMjV5ji9
+inyQYg//WEJ0c3InIH167ZGCCskHkYRaEpDt3nN+YRaGG8ikzjoQ0YzuE3NBAcxy
+BAmchyeW0akBQFiQ/koDVKOK9REYaEQ98JL5ohOdVSp0i6qoyjaAxt3VmEcW72iP
+OTFXSmuwHa63YwsOcs4BJ22/eO5RthaA3x99DTF+Tu30qaPrVMMUtnRwSLWJiWub
+RhDphVxzhz6yz+nVLWROBH8S1Mt9grVdxXcgsdzzy8pN/hdhDprmzOtwnWCHctpD
+9ubAcca+X7CruuU0DkPG1UaVBgN2sr4GFdquAf81lYJMSQT5kMFobzcLZKZfx7j8
++I/OhYrB4gKzIaM9LWPZotXA2QMx+6XtxtYCf5z6mNuI23lYmlFnV28dIBSGhVU1
+TV2x0hd12cMNbOVimS0Xy4TFYbYNpzRFA+ss1hwnC80le8B+lGwBUy3BAPLKL6pN
+J6g0cfaDe0Y78R6rW0xKiujL9ldKdDuO24N3IxtexAhSJkQc049NlC7JsrlyEIX2
+bwRGHv9Jph1Rxqxj6ibp1GzzYp9CkmYK2Ft2VL47NbGkf+s+9UavmX5rtFxvrdve
+NdVmipOrbdZVMEplrzrTFRQlwYJNGNM2bWd1OwYaTHUBCv4eamhjjybDv8CtYx55
+p13NDcm4sWk7gTUa7z9PgzYYdFY6+e6fUyGEm4UJWbQEacsKONU=
+=pepZ
 -----END PGP SIGNATURE-----
