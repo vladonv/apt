@@ -5,7 +5,7 @@ Origin: vladonv
 Label: vladonv APT Repository
 Suite: trixie
 Codename: trixie
-Date: Thu, 31 Dec 2026 19:49:45 UTC
+Date: Fri, 01 Jan 2027 06:51:42 UTC
 Architectures: amd64
 Components: main
 Description: vladonv packages for Debian 13 (trixie)
@@ -23,17 +23,17 @@ SHA256:
  9e9aaed9341699f253fc3083c2f84d3d7a153164994a86da0bd63455718dfb7b 151 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms2sdkACgkQSMjV5ji9
-inyfxw//YMKNvUwjvJlNqjHlWAx4wHj/8EzRrxKnigS4yOXCj24lzzYQdU9gGOzc
-A0fAUXNvumCf/pUuw8IZNkmbchw0FgCwlgXayiNBGdn2PRZihNbOg2D0459MM1ZZ
-rv0SSDXibfcu2EM2THEAlBYPch/DhLbuisLEe+Xbij9RZVSGK2996k0HHdTSLi2A
-/iuLPElKykdmW7rxIsRGQRcVaevKU3pb1StuH+T8WdJtiKwnw1Rv677CMeweVvvc
-ph2Imp+D2Hs9BK0K8jj/wKNFrhUp4D36S7cYtpWbM4e0vvk7cqvz0/wtxOunSKnf
-aYhnI3D19tv4L88EnKYaSzJdNI1w5QWuKvP+B40qKvWilVOuuwqNgaMlK+DmFdnG
-ilErxjMrEHDZeEy0gsWT3hILRKCzDziguXdOos0hP3OWNbF3qVF79DlSqXBg1IHJ
-9RCNViCeFZGo7pEksEVTFDY8K50ijELxUmvj5Rmhe/0dK2Ch/9LGEwRBXqXbsxNj
-Bt1gAE3B3Br5rpxtSd0/YLYHrYd3va+OmaeGr2Vec8V2aB0nOhj8DxT20BADSivV
-X92roUUydbE3D4MwzhWXz/HzntQurwupRI6P3dmm7gMCQH4uP6g62RSFEoSEzLyy
-FGn0bowjFMO9LhK/UPfRXW7N/fwK0McrNg9YOY9ZA9jL0Pkl9nk=
-=oMlC
+iQIzBAEBCgAdFiEEz2OQUA78gkxSqn3mSMjV5ji9inwFAms3TP4ACgkQSMjV5ji9
+inzYVg/+PglnMq/hgP6AxMOUUo2pzrhCC04s/rm9NPpOtxs4+hrmyVrKQvAykeQP
+SLMQuXB+8QCcj9jTMbB8caeJsRjOHBE/eZDTsGz/m53nvjUt+NnYdQl69dCIs8cZ
+d2rwRvXT1pXewbibpMV7pPEHCc5bcYdtu3S6xv/5IMNLzsHE5XEmw7B40lJ2qmnU
+fzrsXGOips44QLUCT8xF/7DjcVaZv/HerjMlNRIMVl5Dads3D7kAJyo8bgU6tddB
+8mQUpiAt2mH+j1/5TojchS7avv1dAkkQIaTjxI2i+a5PrE3jqGwULqX60KWuYA4M
+BlUJxWeTWYpcYw9qJ0yIUGtSHSZobbhg1CArJjSeAN7ozocVhqdSVsFfKxmc9ayY
+8GhLzlUUSKjZ1ngyPxn+fgd49ec4nZvi1ceUj4CBLg1ITTOdsRndT1ZPCNcB8fmj
+r3eFfzDUC09JpER0AAmk1Jad5rz0lH6L1S9E0HVp4j57zI4CuTYYQim6yMwq2BhS
+iWngI8ytYRgsut2n31LcRrqOL0/0YLL2/ABuGkzgOdN8gDvy3JYbilx1R3xUyu/m
+c6Of9pEEmEOenIADsBshpmOQ1NKO7QDTSwccfQ7hgvhb9Ki1o+vJ3hRxXhf2zclp
+f177vEAN2ZeaHNcOSRhTOOgO1JsJwib3oDYsmgjTNAgGdsrEUMI=
+=b8ar
 -----END PGP SIGNATURE-----
